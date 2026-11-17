@@ -1,0 +1,1842 @@
+﻿<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ডা. মাহমুদুল হাসান সুমন | ব্যক্তিগত আর্কাইভ</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Hind Siliguri', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #070a13;
+      color: #f1f5f9;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+      padding: 12px;
+    }
+    
+    /* Container */
+    .gs-hub {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: #080d1a;
+      border-radius: 24px;
+      padding: 24px 20px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    /* Glowing ambient spots - Premium Sky Blue Glow */
+    .glow-1 {
+      position: absolute;
+      top: -80px;
+      left: 10%;
+      width: 320px;
+      height: 320px;
+      background: radial-gradient(circle, rgba(14, 165, 233, 0.18) 0%, transparent 70%);
+      pointer-events: none;
+      border-radius: 50%;
+    }
+    .glow-2 {
+      position: absolute;
+      bottom: -80px;
+      right: 10%;
+      width: 340px;
+      height: 340px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, transparent 70%);
+      pointer-events: none;
+      border-radius: 50%;
+    }
+    
+    /* Glass Panel */
+    .glass-box {
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 18px;
+    }
+    
+    /* Header Bar */
+    .hub-header {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: 22px;
+    }
+    
+    .identity-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    
+    .avatar-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #0ea5e9, #0284c7, #38bdf8);
+      padding: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(14, 165, 233, 0.35);
+      flex-shrink: 0;
+    }
+    .avatar-inner {
+      width: 100%;
+      height: 100%;
+      background: #090d1a;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #38bdf8;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+    
+    .identity-text h1 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+    .identity-subtitle {
+      font-size: 14px;
+      color: #38bdf8;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .identity-subtitle .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #0ea5e9;
+      display: inline-block;
+      box-shadow: 0 0 8px #0ea5e9;
+    }
+    .identity-desc {
+      font-size: 12px;
+      color: #94a3b8;
+      margin-top: 3px;
+    }
+    
+    .btn-yt-sub {
+      background: linear-gradient(135deg, #dc2626, #e11d48);
+      color: #ffffff;
+      padding: 9px 20px;
+      border-radius: 9999px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 20px rgba(220, 38, 38, 0.35);
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+    .btn-yt-sub:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(220, 38, 38, 0.5);
+    }
+
+    /* Top Featured Section */
+    .featured-box {
+      position: relative;
+      z-index: 2;
+      padding: 18px;
+      margin-bottom: 26px;
+    }
+    
+    .featured-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .featured-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: #38bdf8;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      background: rgba(14, 165, 233, 0.14);
+      padding: 3px 10px;
+      border-radius: 20px;
+      border: 1px solid rgba(14, 165, 233, 0.3);
+    }
+    .featured-now-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 65%;
+    }
+    
+    .video-aspect-wrap {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #000;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    }
+    .video-aspect-wrap iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    
+    /* 4 Featured Switcher Buttons */
+    .switcher-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+    @media (max-width: 768px) {
+      .switcher-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .switch-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      padding: 10px 12px;
+      border-radius: 12px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s ease;
+      color: #f1f5f9;
+    }
+    .switch-btn:hover {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(14, 165, 233, 0.4);
+      transform: translateY(-2px);
+    }
+    .switch-btn.active {
+      background: rgba(14, 165, 233, 0.18);
+      border-color: rgba(14, 165, 233, 0.55);
+    }
+    .switch-btn .btn-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .switch-btn.active .btn-title {
+      color: #7dd3fc;
+    }
+    .switch-btn .btn-sub {
+      font-size: 11px;
+      color: #94a3b8;
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Playlists Section Header */
+    .playlist-section-header {
+      position: relative;
+      z-index: 2;
+      margin-bottom: 20px;
+    }
+    .badge-collection {
+      font-size: 12px;
+      font-weight: 800;
+      color: #38bdf8;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .title-collection {
+      font-size: 22px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+    .desc-collection {
+      font-size: 13px;
+      color: #94a3b8;
+      margin-top: 4px;
+    }
+
+    /* Search and Filter Controls */
+    .controls-bar {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 16px;
+      margin-bottom: 18px;
+    }
+    
+    .search-box-wrap {
+      flex: 1;
+      min-width: 260px;
+      position: relative;
+    }
+    .search-input {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 10px 14px 10px 38px;
+      color: #ffffff;
+      font-size: 13px;
+      font-family: inherit;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+    .search-input:focus {
+      border-color: #0ea5e9;
+      background: rgba(255, 255, 255, 0.07);
+      box-shadow: 0 0 15px rgba(14, 165, 233, 0.25);
+    }
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #94a3b8;
+      font-size: 14px;
+      pointer-events: none;
+    }
+    
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #94a3b8;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .filter-btn:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+    }
+    .filter-btn.active {
+      background: #0ea5e9;
+      color: #ffffff;
+      border-color: #0ea5e9;
+      box-shadow: 0 0 12px rgba(14, 165, 233, 0.4);
+    }
+
+    /* Playlists Cards Grid */
+    .playlists-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    
+    .pl-card {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 14px;
+      padding: 14px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+    .pl-card:hover {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(14, 165, 233, 0.4);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px -6px rgba(0, 0, 0, 0.5), 0 0 16px rgba(14, 165, 233, 0.2);
+    }
+    .pl-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+    .pl-tag {
+      font-size: 10px;
+      font-weight: 700;
+      color: #38bdf8;
+      background: rgba(14, 165, 233, 0.12);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .pl-count {
+      font-size: 11px;
+      color: #94a3b8;
+    }
+    .pl-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 4px;
+      line-height: 1.35;
+    }
+    .pl-card:hover .pl-title {
+      color: #7dd3fc;
+    }
+    .pl-preview-track {
+      font-size: 11px;
+      color: #94a3b8;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 10px;
+    }
+    .pl-action-bar {
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding-top: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      color: #38bdf8;
+      font-weight: 600;
+    }
+
+    /* Informative Notification Banner */
+    .info-banner {
+      grid-column: 1 / -1;
+      background: rgba(14, 165, 233, 0.1);
+      border: 1px solid rgba(14, 165, 233, 0.35);
+      padding: 16px;
+      border-radius: 14px;
+      text-align: center;
+      color: #bae6fd;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    /* In-Page Modal / Lightbox */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(2, 6, 16, 0.88);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .modal-card {
+      background: #0b1120;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), 0 0 40px rgba(14, 165, 233, 0.2);
+      border-radius: 20px;
+      width: 100%;
+      max-width: 980px;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transform: scale(0.96);
+      transition: transform 0.25s ease;
+    }
+    .modal-overlay.active .modal-card {
+      transform: scale(1);
+    }
+    
+    /* Modal Header */
+    .modal-header {
+      padding: 14px 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(15, 23, 42, 0.6);
+      gap: 12px;
+    }
+    .modal-title-box h3 {
+      font-size: 16px;
+      font-weight: 800;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .modal-title-box span {
+      font-size: 12px;
+      color: #38bdf8;
+      font-weight: 600;
+    }
+    .modal-close-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #ffffff;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      transition: all 0.2s;
+      flex-shrink: 0;
+    }
+    .modal-close-btn:hover {
+      background: rgba(239, 68, 68, 0.25);
+      color: #f87171;
+    }
+
+    /* Modal Content: Split Grid */
+    .modal-content-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 16px;
+      padding: 16px;
+      overflow-y: auto;
+      flex: 1;
+    }
+    @media (max-width: 768px) {
+      .modal-content-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    /* Left: Video Player */
+    .modal-player-box {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .modal-aspect-video {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #000;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .modal-aspect-video iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .modal-playing-now {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .now-playing-label {
+      font-size: 10px;
+      font-weight: 700;
+      color: #94a3b8;
+      text-transform: uppercase;
+    }
+    .now-playing-title {
+      font-weight: 700;
+      color: #38bdf8;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 280px;
+    }
+    
+    /* Right: Interactive Tracklist */
+    .modal-tracklist-box {
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .tracklist-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .tracklist-header h4 {
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    .tracklist-header span {
+      font-size: 11px;
+      color: #38bdf8;
+      font-weight: 600;
+    }
+    .tracks-scroll-area {
+      overflow-y: auto;
+      flex: 1;
+      max-height: 270px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-right: 4px;
+    }
+    .track-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      color: #e2e8f0;
+      text-align: left;
+    }
+    .track-row:hover {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(14, 165, 233, 0.3);
+    }
+    .track-row.active {
+      background: rgba(14, 165, 233, 0.18);
+      border-color: rgba(14, 165, 233, 0.45);
+      color: #7dd3fc;
+    }
+    .track-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .track-row.active .track-num {
+      background: #0ea5e9;
+      color: #ffffff;
+    }
+    .track-name {
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      flex: 1;
+    }
+    .track-icon {
+      font-size: 11px;
+      opacity: 0.6;
+      flex-shrink: 0;
+    }
+    .track-row.active .track-icon {
+      opacity: 1;
+      color: #38bdf8;
+    }
+
+    /* Modal Footer */
+    .modal-footer {
+      padding: 10px 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(15, 23, 42, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+    .modal-yt-ext-link {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .modal-yt-ext-link:hover {
+      text-decoration: underline;
+    }
+    .modal-bottom-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .modal-bottom-btn:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    /* Footer Hub */
+    .hub-footer {
+      position: relative;
+      z-index: 2;
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #64748b;
+      gap: 10px;
+    }
+    .hub-footer a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .hub-footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="gs-hub" id="ds-glass-hub">
+    
+    <!-- Ambient Sky Blue Glows -->
+    <div class="glow-1"></div>
+    <div class="glow-2"></div>
+
+    <!-- Header Section -->
+    <header class="hub-header">
+      <div class="identity-wrap">
+        <div class="avatar-badge">
+          <div class="avatar-inner">DS</div>
+        </div>
+        <div class="identity-text">
+          <h1>ডা. মাহমুদুল হাসান সুমন</h1>
+          <div class="identity-subtitle">
+            <span class="dot"></span>
+            <span>ব্যক্তিগত আর্কাইভ</span>
+            <span style="color: #64748b;">•</span>
+            <span style="color: #94a3b8; font-size: 12px;">@drsumon200</span>
+          </div>
+          <p class="identity-desc">
+            চিকিৎসক (সিলেট এমএজি ওসমানী মেডিকেল কলেজ) ও নিবন্ধিত আবৃত্তিশিল্পী (বাংলাদেশ বেতার সিলেট)
+          </p>
+        </div>
+      </div>
+
+      <a href="https://www.youtube.com/@drsumon200?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn-yt-sub">
+        ▶ সাবস্ক্রাইব
+      </a>
+    </header>
+
+    <!-- Top Featured Player (Startup 4 Videos: পেন্ডুলাম, বনলতা সেন, ORIGAMI, বন্ধুদের গল্প) -->
+    <section class="glass-box featured-box">
+      <div class="featured-head">
+        <span class="featured-tag">নির্বাচিত ভিডিও প্লেয়ার</span>
+        <span class="featured-now-title" id="featured-now-label">পেন্ডুলাম | বাংলা থ্রিলার শর্ট ফিল্ম | নির্মাণ: মাহমুদুল হাসান সুমন</span>
+      </div>
+
+      <!-- Main Video Frame -->
+      <div class="video-aspect-wrap">
+        <iframe 
+          id="featured-iframe"
+          src="https://www.youtube.com/embed/BT4jCrnSwCQ" 
+          title="ডা. মাহমুদুল হাসান সুমন" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- 4 Quick Switch Buttons (Exact 4 as requested) -->
+      <div class="switcher-grid">
+        <button onclick="switchFeaturedVideo('BT4jCrnSwCQ', 'পেন্ডুলাম | বাংলা থ্রিলার শর্ট ফিল্ম | নির্মাণ: মাহমুদুল হাসান সুমন', this)" class="switch-btn active">
+          <div class="btn-title">▶ পেন্ডুলাম</div>
+          <div class="btn-sub">শর্ট ফিল্ম (সুমনের নির্মাণ)</div>
+        </button>
+        <button onclick="switchFeaturedVideo('gzaVGND5H9E', 'বনলতা সেন | জীবনানন্দ দাশের কালজয়ী কবিতা | মাহমুদুল হাসান সুমন', this)" class="switch-btn">
+          <div class="btn-title">▶ বনলতা সেন</div>
+          <div class="btn-sub">জীবনানন্দ দাশের কবিতা</div>
+        </button>
+        <button onclick="switchFeaturedVideo('-kPHr8JeMQU', 'ORIGAMI | One minute Bangla Short Film | Inspired by The Lunchbox', this)" class="switch-btn">
+          <div class="btn-title">▶ ORIGAMI</div>
+          <div class="btn-sub">শর্ট ফিল্ম (Lunchbox)</div>
+        </button>
+        <button onclick="switchFeaturedVideo('dlxpZUbQv1k', 'বন্ধুদের গল্প | IEP | 57th MBBS & 8th BDS | Edited by Sumon', this)" class="switch-btn">
+          <div class="btn-title">▶ বন্ধুদের গল্প</div>
+          <div class="btn-sub">মেডিকেল জীবনের স্মৃতিগাথা</div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Playlists Hub Section -->
+    <section class="playlist-section-header">
+      <div class="badge-collection">
+        <span>★</span>
+        <span>ইউটিউব চ্যানেলের প্লেলিস্ট কালেকশন</span>
+      </div>
+      <h2 class="title-collection">কবিতা আবৃত্তি, অডিও গল্প ও শর্ট ফিল্মের সকল প্লেলিস্ট</h2>
+      <p class="desc-collection">যেকোনো প্লেলিস্টে ক্লিক করলে সরাসরি এই পেজের ভেতরেই তার সব ভিডিওর তালিকা ও প্লেয়ার ওপেন হবে:</p>
+
+      <!-- Search and Filter Bar -->
+      <div class="controls-bar">
+        <div class="search-box-wrap">
+          <span class="search-icon">🔍</span>
+          <input 
+            type="text" 
+            id="pl-search-input" 
+            oninput="handleSearch()" 
+            placeholder="কবি বা কথাসাহিত্যিকের নাম দিয়ে খুঁজুন (যেমন: হুমায়ূন আহমেদ, রবীন্দ্রনাথ, জীবনানন্দ, সুনীল)..."
+            class="search-input"
+          >
+        </div>
+
+        <div class="filter-pills">
+          <button onclick="filterBy('all', this)" class="filter-btn active">সকল সংকলন</button>
+          <button onclick="filterBy('classic', this)" class="filter-btn">ধ্রুপদী ও রবীন্দ্র-জীবনানন্দ</button>
+          <button onclick="filterBy('contemporary', this)" class="filter-btn">আধুনিক ও প্রিয় কবিদের কবিতা</button>
+          <button onclick="filterBy('special', this)" class="filter-btn">উপন্যাস, গান ও জীবনচিত্র</button>
+          <button onclick="filterBy('films', this)" class="filter-btn">শর্ট ফিল্ম</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Playlists Grid -->
+    <div class="playlists-grid" id="playlists-grid-box">
+      <!-- Populated via JavaScript with Exact Real Tracks -->
+    </div>
+
+    <!-- Hub Footer -->
+    <footer class="hub-footer">
+      <span>ডা. মাহমুদুল হাসান সুমন • ব্যক্তিগত ডিজিটাল আর্কাইভ © ২০২৬</span>
+      <a href="https://www.youtube.com/@drsumon200" target="_blank" rel="noopener noreferrer">
+        ইউটিউবে অফিসিয়াল চ্যানেল (@drsumon200) খুলুন →
+      </a>
+    </footer>
+
+  </div>
+
+  <!-- In-Page Playlist Modal / Lightbox -->
+  <div class="modal-overlay" id="playlist-modal-overlay">
+    <div class="modal-card">
+      
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <div class="modal-title-box">
+          <h3 id="modal-title">প্লেলিস্টের নাম</h3>
+          <span id="modal-count-info">ভিডিও তালিকা</span>
+        </div>
+        <button class="modal-close-btn" onclick="closeModal()" title="বন্ধ করুন">✕</button>
+      </div>
+
+      <!-- Modal Body (Left: Video Player, Right: Interactive Tracklist) -->
+      <div class="modal-content-grid">
+        
+        <!-- Player -->
+        <div class="modal-player-box">
+          <div class="modal-aspect-video">
+            <iframe 
+              id="modal-iframe"
+              src="" 
+              title="প্লেলিস্ট প্লেয়ার" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+              allowfullscreen>
+            </iframe>
+          </div>
+          
+          <div class="modal-playing-now">
+            <div>
+              <span class="now-playing-label">এখন প্লে হচ্ছে:</span>
+              <div class="now-playing-title" id="modal-active-track-title">ভিডিও লোড হচ্ছে...</div>
+            </div>
+            <span style="font-size: 11px; color: #38bdf8; font-weight: 700;">● সরাসরি চলছে</span>
+          </div>
+        </div>
+
+        <!-- Tracklist -->
+        <div class="modal-tracklist-box">
+          <div class="tracklist-header">
+            <h4>ভিডিও ও অডিওর তালিকা</h4>
+            <span>ক্লিক করলেই চলবে</span>
+          </div>
+
+          <div class="tracks-scroll-area" id="modal-tracklist-items">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="modal-footer">
+        <a id="modal-yt-full-link" href="#" target="_blank" rel="noopener noreferrer" class="modal-yt-ext-link">
+          ইউটিউবে সম্পূর্ণ সংকলনটি খুলুন ↗
+        </a>
+        <button class="modal-bottom-btn" onclick="closeModal()">ফিরে যান</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- JavaScript: Playlists Data, Humayun Ahmed Stories, Short Films & Lightbox -->
+  <script>
+    const allPlaylists = [
+
+      {
+        id: "humayun-ahmed-audio-stories",
+        title: "হুমায়ূন আহমেদের গল্প",
+        category: "special",
+        poet: "হুমায়ূন আহমেদ",
+        keywords: ["হুমায়ূন আহমেদ", "হুমায়ুন", "humayun ahmed", "নন্দিনী", "লিপি", "একটি নীল বোতাম", "একজন ক্রীতদাস", "গল্প", "অডিও গল্প", "রূপা"],
+        tracks: [
+          { videoId: "6v5gNTsdV0c", title: "Nondini | নন্দিনী | Bangla Audio Story | Humayun Ahmed | Sumon" },
+          { videoId: "35zs9x1DwNg", title: "Lipi | লিপি | Bangla Audio Story | Humayun Ahmed | Sumon" },
+          { videoId: "XbGPtFc8qmo", title: "Ekti Neel Botam | একটি নীল বোতাম | Bangla Audio Story | Humayun Ahmed" },
+          { videoId: "2PAU8YyPO5Q", title: "Ekjon Kritodash | একজন ক্রীতদাস | Bangla Audio Story | Humayun Ahmed" },
+          { videoId: "3GFGiSmPqC8", title: "আমি রূপাকে কখনো চিঠি লিখি নি | হুমায়ুন আহমেদ | Poetry of Sumon" }
+        ]
+      },
+      {
+        id: "PLuGlwPvvJfZ6zkjnZKHIZWpyMLFQsuzye",
+        title: "ফিল্মোগ্রাফি ও শর্ট ফিল্ম",
+        category: "films",
+        poet: "মাহমুদুল হাসান সুমন",
+        keywords: ["শর্ট ফিল্ম", "short film", "origami", "পেন্ডুলাম", "pendulum", "ভালো থাকিস বন্ধু", "ফুলেশ্বরী", "ফিল্মোগ্রাফি", "filmography"],
+        tracks: [
+          { videoId: "-kPHr8JeMQU", title: "ORIGAMI | One minute Bangla Short Film | Inspired by The Lunchbox" },
+          { videoId: "BT4jCrnSwCQ", title: "Pendulum (পেন্ডুলাম) | 2026 | Bangla Thriller Short Film" },
+          { videoId: "3pDNb7-zfdI", title: "Bhalo Thakish Bondhu | ভালো থাকিস বন্ধু | Intern Ending Short Film" },
+          { videoId: "JGHLzaZrjrE", title: "Fuleshwari | ফুলেশ্বরী | Bangla Short film (2025)" },
+          { videoId: "H55UxAW9Cos", title: "Two lost Souls | A Short Film by Sumon" },
+          { videoId: "GKCMFoLWc_Q", title: "The Palace Luxury Resort | Cinematic Video | Dr. Sumon" },
+          { videoId: "0pmtSSGndgI", title: "Shadapathor 2026 | Bholagong Sylhet | A film by Sumon" },
+          { videoId: "Tc4tthGk1fA", title: "Wedding Stories • Sharmin & Jawad | Frames by Sumon" },
+          { videoId: "ua-rCq8FLYI", title: "শুধু তোমাকেই ভালোবেসে | Travel Video | Sylhet" }
+        ]
+      },
+      {
+        id: "PLIbHgFG_jJF8",
+        title: "SOMC Tales",
+        category: "special",
+        poet: "SOMC Doctors",
+        keywords: ["somc tales", "somc", "57th mbbs", "মেডিকেল", "medical", "বন্ধুদের গল্প", "horror night", "intern"],
+        tracks: [
+          { videoId: "dlxpZUbQv1k", title: "বন্ধুদের গল্প | IEP | 57th MBBS & 8th BDS | Edited by Sumon" },
+          { videoId: "GKCMFoLWc_Q", title: "The Palace Luxury Resort | Dr. Sumon" },
+          { videoId: "dNZQWBnbLUs", title: "Behind the scene • Intro Video of IEP | A Video by Sumon" },
+          { videoId: "9NyciXl2onc", title: "Behind the Scene • বন্ধু ভালো থাকিস | A video By Sumon" },
+          { videoId: "bhSGSJTXgWE", title: "Horror Night • Adda by SOMC Doctors • 2026" },
+          { videoId: "GVPs_9ORDBU", title: "Intern Ending of 57 | Intro Video | A video by Sumon" },
+          { videoId: "3pDNb7-zfdI", title: "Bhalo Thakish Bondhu | ভালো থাকিস বন্ধু | Intern Ending Short Film" },
+          { videoId: "Tc4tthGk1fA", title: "Wedding Stories • Sharmin & Jawad | Frames by Sumon" },
+          { videoId: "l5IlpaPn5J0", title: "রবীন্দ্রসংগীত ও প্রেমের কবিতা | সুমন | শেখ সাদী" },
+          { videoId: "ua-rCq8FLYI", title: "শুধু তোমাকেই ভালোবেসে | Travel Video | Sylhet" },
+          { videoId: "0pmtSSGndgI", title: "Shadapathor 2026 | Bholagong | Sylhet | A film by Sumon" }
+        ]
+      },
+      {
+        id: "PLb9bQUZ0-oE0",
+        title: "Untitled",
+        category: "special",
+        poet: "মাহমুদুল হাসান সুমন",
+        keywords: ["untitled", "সহজ মানুষ", "ইলাবতী", "মালা", "অঞ্জন দত্ত", "anjan dutt"],
+        tracks: [
+          { videoId: "1BBUXAqzuLk", title: "সহজ মানুষ • মাহমুদুল হাসান সুমন" },
+          { videoId: "dbyhijd1Cxk", title: "একটি প্রেমের কবিতা • সুমন" },
+          { videoId: "KQn0DHrpfho", title: "ইলাবতী | বাংলা কবিতা | নির্মাণ- মাহমুদুল হাসান সুমন" },
+          { videoId: "xolfpuMmlG4", title: "ভালবাসা ছাড়াও আরো অনেক কিছু চেয়েছি আমি | সুমন" },
+          { videoId: "WnK7hjxKDWo", title: "চিঠি | প্রিয় নীলাঞ্জনা | ইকবাল খান | সুমন" },
+          { videoId: "uKTz_8-pWEY", title: "আপন বলতে আমার কেউ নেই | সামিউল বিশ্বাস | সুমন" },
+          { videoId: "BIDVscVUHl8", title: "Mayera Mitthe Kotha Bole | মায়েরা মিথ্যা কথা বলে | Sumon" },
+          { videoId: "S1lud3ulkgY", title: "তোমারে পেয়ে গেলে | বাংলা কবিতা | Sumon" },
+          { videoId: "S3aYoYpx3M8", title: "Mala | মালা | Anjan Dutt | Mahmudul Hasan Sumon" }
+        ]
+      },
+      {
+        id: "PLGzOLQxb7Sy4",
+        title: "উপন্যাসঃ কাঞ্চন ফুলের কবি",
+        category: "special",
+        poet: "মাসুদ আহমেদ",
+        keywords: ["কাঞ্চন ফুলের কবি", "উপন্যাস", "masud ahmed", "kanchan phooler kobi"],
+        tracks: [
+          { videoId: "urWXK1oBjNw", title: "Kanchon Phooler Kobi Part -01 | কাঞ্চন ফুলের কবি | Masud Ahmed" },
+          { videoId: "p_XvZb6xrh4", title: "Kanchon Phooler Kobi Part -02 | কাঞ্চন ফুলের কবি | Masud Ahmed" }
+        ]
+      },
+      {
+        id: "PLafD3idxWFcE",
+        title: "সুমনের গান",
+        category: "special",
+        poet: "ডা. সুমন",
+        keywords: ["সুমনের গান", "গান", "song", "একলা থাকা মানুষ", "স্বীকারোক্তি", "রবীন্দ্রসংগীত"],
+        tracks: [
+          { videoId: "ZHpOZtjvO80", title: "একলা থাকা মানুষ | Ekla Thaka Manush | Original Bangla Song 2025" },
+          { videoId: "5Uzxf6funJs", title: "Shikarokti | স্বীকারোক্তি | Bangla Song 2025 | Sumon | Sadi" },
+          { videoId: "l5IlpaPn5J0", title: "রবীন্দ্রসংগীত ও প্রেমের কবিতা | সুমন | শেখ সাদী" }
+        ]
+      },
+      {
+        id: "PLe9nk-J_Z-o0",
+        title: "বিবাহ ডাইরিজ",
+        category: "special",
+        poet: "স্মৃতিগাথা",
+        keywords: ["বিবাহ ডাইরিজ", "bibaha diaries", "wedding"],
+        tracks: [
+          { videoId: "Tc4tthGk1fA", title: "Wedding Stories • Sharmin & Jawad • Episode-01 | Frames by Sumon" }
+        ]
+      },
+      {
+        id: "PLEX7u3RI6r-E",
+        title: "Travel Vlog",
+        category: "special",
+        poet: "ডা. সুমন",
+        keywords: ["travel vlog", "travel", "vlog", "sylhet", "ভ্রমণ"],
+        tracks: [
+          { videoId: "0pmtSSGndgI", title: "Shadapathor 2026 | Bholagong | Sylhet | A film by Sumon" },
+          { videoId: "ua-rCq8FLYI", title: "শুধু তোমাকেই ভালোবেসে | Travel Video | Sylhet" },
+          { videoId: "GKCMFoLWc_Q", title: "The Palace Luxury Resort | Dr. Sumon" }
+        ]
+      },
+      {
+        id: "PLuGlwPvvJfZ4GNIRMru-ArAwI_ADozarz",
+        title: "Thriller",
+        category: "special",
+        poet: "তাহমিনা জাফর",
+        keywords: ["thriller", "মেঘ পোড়াদের ঘর", "audio story", "tahmina zafar"],
+        tracks: [
+          { videoId: "r_zXrRR-5AA", title: "Megh Porader Ghor | মেঘ পোড়াদের ঘর | Bangla Audio Story | Tahmina Zafar" }
+        ]
+      },
+      {
+        id: "PLuGlwPvvJfZ5Y9RrKgE-JF6gHt7IEg1WG",
+        title: "কুমরান নাহারের গল্প",
+        category: "special",
+        poet: "কুমরান নাহার",
+        keywords: ["কুমরান নাহার", "qumrun naher", "গন্তব্য", "destination"],
+        tracks: [
+          { videoId: "zKf6kHMh0T8", title: "Destination | গন্তব্য | Bangla Audio Story | Qumrun Naher | Sumon" }
+        ]
+      },
+      {
+        id: "PLHB-gNiUtn0o",
+        title: "পুষ্পিকার গান",
+        category: "special",
+        poet: "পুষ্পিকা",
+        keywords: ["পুষ্পিকা", "pushpika", "গান"],
+        tracks: [
+          { videoId: "dBg9b63mbHI", title: "সকাতরে ঐ | পুষ্পিকা | A Video by Sumon" }
+        ]
+      },
+      {
+        id: "PLMffP-dGmPwI",
+        title: "মনোলগ - জীবন আসলে কেমন?",
+        category: "special",
+        poet: "ডা. সুমন",
+        keywords: ["মনোলগ", "monologue", "জীবন", "ডিসকভারি"],
+        tracks: [
+          { videoId: "0_bheEerE-Q", title: "জীবন আসলে কেমন? • ডিসকভারি • প্রথম পর্ব" }
+        ]
+      },
+      {
+        id: "PLSU3uep4vouA",
+        title: "সুমনের কবিতা",
+        category: "special",
+        poet: "ডা. সুমন",
+        keywords: ["সুমনের কবিতা", "চুরি", "অনুকবিতা"],
+        tracks: [
+          { videoId: "HCQFCCTDhPs", title: "চুরি • একটি অনুকবিতা • A poem by Dr. Sumon" }
+        ]
+      },
+
+      {
+        id: "PLXXyLjnn882s",
+        title: "জীবনানন্দ দাশের কবিতা",
+        category: "classic",
+        poet: "জীবনানন্দ দাশ",
+        keywords: ["জীবনানন্দ", "jibanananda", "বনলতা সেন", "bonolota sen", "অনন্ত জীবন"],
+        tracks: [
+          { videoId: "gzaVGND5H9E", title: "বনলতা সেন | জীবনানন্দ দাশ | মাহমুদুল হাসান সুমন" },
+          { videoId: "1mkzvTJ_adE", title: "অনন্ত জীবন যদি পাই আমি • জীবনানন্দ দাশ | সুমন" }
+        ]
+      },
+      {
+        id: "PLG_jKsB9y-n4",
+        title: "রবীন্দ্রনাথ ঠাকুরের কবিতা",
+        category: "classic",
+        poet: "রবীন্দ্রনাথ ঠাকুর",
+        keywords: ["রবীন্দ্রনাথ", "ঠাকুর", "rabindranath", "tagore", "ছোট-বড়"],
+        tracks: [
+          { videoId: "QyBu8RZaOPE", title: "ছোট-বড় • রবীন্দ্রনাথ ঠাকুরের কবিতা • সুমন" }
+        ]
+      },
+      {
+        id: "PLeBxyQ_p-4cM",
+        title: "সুনীল গঙ্গোপাধ্যায়ের কবিতা",
+        category: "classic",
+        poet: "সুনীল গঙ্গোপাধ্যায়",
+        keywords: ["সুনীল", "গঙ্গোপাধ্যায়", "sunil", "gangopadhyay", "কেউ কথা রাখেনি"],
+        tracks: [
+          { videoId: "nwyksNgnUeg", title: "সুনীল গঙ্গোপাধ্যায়ের কবিতা | কেউ কথা রাখেনি | সুমন" }
+        ]
+      },
+      {
+        id: "PLbYfJuGAvXj0",
+        title: "পূর্ণেন্দু পত্রীর কবিতা",
+        category: "classic",
+        poet: "পূর্ণেন্দু পত্রী",
+        keywords: ["পূর্ণেন্দু পত্রী", "purnendu patri", "কথোপকথন"],
+        tracks: [
+          { videoId: "tiXSO8D81xY", title: "Kothopokothon | কথোপকথন | Bangla Kobita | Purnendu Potri | Sumon" }
+        ]
+      },
+      {
+        id: "PLH1bfQNjxoO4",
+        title: "কহলিল জিবরানের কবিতা",
+        category: "classic",
+        poet: "কহলিল জিবরান",
+        keywords: ["কহলিল জিবরান", "kahlil gibran", "জিবরান"],
+        tracks: [
+          { videoId: "jc4bs9GKuuE", title: "তোমার সন্তানেরা তোমার সন্তান নয় | কহলিল জিবরান | সুমন" }
+        ]
+      },
+      {
+        id: "PLWdbfpvZ0JA8",
+        title: "নীরেন্দ্রনাথ চক্রবর্তীর কবিতা",
+        category: "classic",
+        poet: "নীরেন্দ্রনাথ চক্রবর্তী",
+        keywords: ["নীরেন্দ্রনাথ চক্রবর্তী", "nirendranath chakraborty", "অমলকান্তি"],
+        tracks: [
+          { videoId: "FpfXUrvrqQM", title: "অমলকান্তি | নীরেন্দ্রনাথ চক্রবর্তী | Sumon" }
+        ]
+      },
+      {
+        id: "PLPTwDh8BIGWA",
+        title: "শক্তি চট্টোপাধ্যায়ের কবিতা",
+        category: "classic",
+        poet: "শক্তি চট্টোপাধ্যায়",
+        keywords: ["শক্তি চট্টোপাধ্যায়", "shakti chattopadhyay"],
+        tracks: [
+          { videoId: "HAmCD1ej4P8", title: "আমরা ক্রমশই একে অপরের কাছ থেকে দূরে চলে যাচ্ছি | শক্তি চট্টোপাধ্যায় | সুমন" }
+        ]
+      },
+
+      {
+        id: "PLuGlwPvvJfZ7YF02zBrkwRN9TQjWImCEI",
+        title: "হুমায়ুন আজাদের কবিতা",
+        category: "contemporary",
+        poet: "হুমায়ুন আজাদ",
+        keywords: ["হুমায়ুন আজাদ", "humayun azad", "আজাদ"],
+        tracks: [
+          { videoId: "S1b8CrwelJg", title: "অজস্র জন্ম ধরে আমি তোমার দিকে আসছি | হুমায়ূন আজাদ | সুমন" },
+          { videoId: "j-dyJIHbCks", title: "মানুষের সঙ্গ ছাড়া সব ভালো লাগে • হুমায়ূন আজাদ • সুমন" },
+          { videoId: "2CN_V5ctht0", title: "আমাদের মা | হুমায়ূন আজাদ | আবৃত্তি: সুমন" },
+          { videoId: "BRcqdhDAOnU", title: "আমি সম্ভবত খুব ছোটো কিছুর জন্য মারা যাবো | হুমায়ুন আজাদ | সুমন" },
+          { videoId: "ulxEgk00-is", title: "তোমার দিকে আসছি | Humaiyun Azad | Sumon" }
+        ]
+      },
+      {
+        id: "PLFFs9voJXjGg",
+        title: "নির্মলেন্দু গুণের কবিতা",
+        category: "contemporary",
+        poet: "নির্মলেন্দু গুণ",
+        keywords: ["নির্মলেন্দু গুণ", "nirmalendu gun", "তুমি চলে যাচ্ছো"],
+        tracks: [
+          { videoId: "N0VBBWp4UTo", title: "তুমি চলে যাচ্ছো | নির্মলেন্দু গুণ | কণ্ঠে সুমন" },
+          { videoId: "smtYBPScqF8", title: "তুমি চলে যাচ্ছো • নির্মলেন্দু গুণ • সুমন" },
+          { videoId: "pcU4bby9MWM", title: "শুধু তোমার জন্য • নির্মলেন্দু গুণ • সুমন" },
+          { videoId: "EQrkU1aYrw4", title: "আমি বলছি না ভালোবাসতেই হবে | নির্মলেন্দু গুণ | সুমন" },
+          { videoId: "aMbx7-jSimo", title: "আমি হয়তো মানুষ নই | নির্মলেন্দু গুণ | সুমন" },
+          { videoId: "lIgZstkHgYI", title: "আমি হয়তো মানুষ নই | নির্মলেন্দু গুণ | Sumon" }
+        ]
+      },
+      {
+        id: "PLRqudbL0AKaI",
+        title: "স্বপ্নীল চক্রবর্তীর কবিতা",
+        category: "contemporary",
+        poet: "স্বপ্নীল চক্রবর্তী",
+        keywords: ["স্বপ্নীল চক্রবর্তী", "swapnil chakraborty", "প্যারাসিটামল", "ব্রেকআপ"],
+        tracks: [
+          { videoId: "wu0xRdJqL5o", title: "ভেতর বাড়ি মর্গ • স্বপ্নীল চক্রবর্তী • সুমন" },
+          { videoId: "bt93-wmLsNs", title: "স্বপ্নীল চক্রবর্তীর কবিতা • সুমন" },
+          { videoId: "fITzPH8yB0k", title: "প্যারাসিটামল • স্বপ্নীল চক্রবর্তী • সুমন" },
+          { videoId: "l_W3YvHl478", title: "ব্রেকআপ | স্বপ্নীল চক্রবর্তী | সুমন" },
+          { videoId: "8DU8t-2icaY", title: "নীরবতা শিখি | স্বপ্নীল চক্রবর্তী | সুমন" },
+          { videoId: "3W0HvCVMPPA", title: "প্রেমিকা | স্বপ্নীল চক্রবর্তী | Sumon" },
+          { videoId: "QFZ8iHN2rCo", title: "সংসার | স্বপ্নীল চক্রবর্তী | সুমন" }
+        ]
+      },
+      {
+        id: "PLNz4xN_v_7L0",
+        title: "সালফিউরিক শুভর কবিতা",
+        category: "contemporary",
+        poet: "সালফিউরিক শুভ",
+        keywords: ["সালফিউরিক শুভ", "sulfuric shuvo", "বৃষ্টি"],
+        tracks: [
+          { videoId: "e0qoiby2T5g", title: "বৃষ্টি | সালফিউরিক শুভ্রর কবিতা | সুমন" },
+          { videoId: "ofkTl632oA8", title: "চিরকাল সত্য বলার মধ্যে কোনো আনন্দ নেই | সালফিউরিক শুভ | সুমন" },
+          { videoId: "66cUGjMFWmk", title: "আম্মাকে • সালফিউরিক শুভ • সুমন" }
+        ]
+      },
+      {
+        id: "PLI-aU8KR93Oo",
+        title: "তসলিমা নাসরীনের কবিতা",
+        category: "contemporary",
+        poet: "তসলিমা নাসরীন",
+        keywords: ["তসলিমা নাসরীন", "taslima nasrin", "প্রিয় রুদ্র"],
+        tracks: [
+          { videoId: "NQXRSKCM3g4", title: "তোমার সঙ্গে দেখা হবে না আমার • তসলিমা নাসরীন • সুমন" },
+          { videoId: "iljT9QQZR90", title: "তোমার সঙ্গে দেখা হবে না আমার | তসলিমা নাসরিন | সুমন" },
+          { videoId: "8XW7_mSvXAc", title: "প্রিয় রুদ্র | তসলিমা নাসরিন | রুদ্র মোহাম্মদ শহীদুল্লাহ | সুমন" }
+        ]
+      },
+      {
+        id: "PLH8RXb48_Y74",
+        title: "হেলাল হাফিজের কবিতা",
+        category: "contemporary",
+        poet: "হেলাল হাফিজ",
+        keywords: ["হেলাল হাফিজ", "helal hafiz", "যাতায়াত", "পত্র দিও"],
+        tracks: [
+          { videoId: "qXQ4cR64w14", title: "যাতায়াত | হেলাল হাফিজ | Dr. Sumon" },
+          { videoId: "NXyOVMMkY0c", title: "পত্র দিও | হেলাল হাফিজ | সুমন" }
+        ]
+      },
+      {
+        id: "PLC4GroVE3D_A",
+        title: "শামসুর রহমানের কবিতা",
+        category: "contemporary",
+        poet: "শামসুর রহমান",
+        keywords: ["শামসুর রহমান", "shamsur rahman"],
+        tracks: [
+          { videoId: "IXvOyNdiygg", title: "একটি কবিতাসন্ধ্যা ও তুমি | শামসুর রহমান | সুমন" },
+          { videoId: "KOC-2eQnTHw", title: "কখনো আমার মা'কে | শামসুর রহমান | সুমন" }
+        ]
+      },
+      {
+        id: "PLBM9S_ETqChk",
+        title: "উদয়ন রাজীবের কবিতা",
+        category: "contemporary",
+        poet: "উদয়ন রাজীব",
+        keywords: ["উদয়ন রাজীব", "udayan rajib"],
+        tracks: [
+          { videoId: "KgyN9OU25Tk", title: "দুঃখ | উদয়ন রাজীব | কণ্ঠে সুমন" },
+          { videoId: "Tw7ec_NCoP4", title: "আমার ঘরে যদি তুমি আসো | উদয়ন রাজীব | Dr Sumon" }
+        ]
+      },
+      {
+        id: "PLJcfNv0BeeEk",
+        title: "ওয়ালিদ প্রত্যয় এর কবিতা",
+        category: "contemporary",
+        poet: "ওয়ালিদ প্রত্যয়",
+        keywords: ["ওয়ালিদ প্রত্যয়", "walid prattoy", "কাজোরি"],
+        tracks: [
+          { videoId: "RswtJbKvPTs", title: "কাজোরি তুমি তো জানতে | ওয়ালিদ প্রত্যয় | কণ্ঠে সুমন" },
+          { videoId: "z-CPJoBuKLw", title: "কাজোরী তুমি তো জানতে • ওয়ালিদ প্রত্যয় | সুমন" }
+        ]
+      },
+      {
+        id: "PLPtWEksWxRoo",
+        title: "ভাস্কর চক্রবর্তীর কবিতা",
+        category: "contemporary",
+        poet: "ভাস্কর চক্রবর্তী",
+        keywords: ["ভাস্কর চক্রবর্তী", "bhaskar chakraborty", "প্রার্থনা", "সুপর্ণা"],
+        tracks: [
+          { videoId: "ujy9WNL_Nj0", title: "প্রার্থনা • ভাস্কর চক্রবর্তী • সুমন" },
+          { videoId: "yJoxuEagV3E", title: "শীতকাল কবে আসবে সুপর্ণা? | ভাস্কর চক্রবর্তী | সুমন" }
+        ]
+      },
+      {
+        id: "PLd-M1jRnIkhA",
+        title: "ইমতিয়াজ মাহমুদের কবিতা",
+        category: "contemporary",
+        poet: "ইমতিয়াজ মাহমুদ",
+        keywords: ["ইমতিয়াজ মাহমুদ", "imtiaz mahmud"],
+        tracks: [
+          { videoId: "8a4T-EzAHUA", title: "আমি মরে গেলে বন্ধুরা বোধহয় কেউ কেউ আসবে • ইমতিয়াজ মাহমুদ • সুমন" },
+          { videoId: "TSEgus4g_XE", title: "একদিন সব অবহেলা দ্বিগুণ করে ফিরিয়ে দেবো | ইমতিয়াজ মাহমুদ | সুমন" }
+        ]
+      },
+      {
+        id: "PLNBBaUuNMuPE",
+        title: "সোয়েব মাহমুদের কবিতা",
+        category: "contemporary",
+        poet: "সোয়েব মাহমুদ",
+        keywords: ["সোয়েব মাহমুদ", "shoeb mahmud"],
+        tracks: [
+          { videoId: "uyxgWlpENI8", title: "নেবে কি নেবে না • সোয়েব মাহমুদ • সুমন" },
+          { videoId: "xMCDJhCvEv4", title: "সমুদ্র আমাকে নেবে না | সোয়েব মাহমুদ | সুমন" }
+        ]
+      },
+      {
+        id: "PLXczyxvSoj9Y",
+        title: "তানিম মাহাবুবের কবিতা",
+        category: "contemporary",
+        poet: "তানিম মাহাবুব",
+        keywords: ["তানিম মাহাবুব", "tanim mahabub"],
+        tracks: [
+          { videoId: "TR0g6ZkbTyc", title: "বেনামী দীর্ঘশ্বাস | তানিম মাহাবুব | Dr. Sumon" }
+        ]
+      },
+
+      {
+        id: "PLV4yhrSp9Aqw",
+        title: "জয় গোস্বামীর কবিতা",
+        category: "contemporary",
+        poet: "জয় গোস্বামী",
+        keywords: ["জয় গোস্বামী", "joy goswami", "সুপ্রভাত"],
+        tracks: [
+          { videoId: "x3qxp3WgHJs", title: "সুপ্রভাত | জয় গোস্বামী | সুমন" }
+        ]
+      },
+      {
+        id: "PLZrGFQQAWyFA",
+        title: "সুবোধ সরকারের কবিতা",
+        category: "contemporary",
+        poet: "সুবোধ সরকার",
+        keywords: ["সুবোধ সরকার", "subodh sarkar", "রূপমকে একটা চাকরি দিন"],
+        tracks: [
+          { videoId: "_ACEWU5ft-E", title: "রূপমকে একটা চাকরি দিন | সুবোধ সরকার | সুমন" }
+        ]
+      },
+      {
+        id: "PLNvIyrcHjlkA",
+        title: "পার্থ প্রতিম চৌধুরীর কবিতা",
+        category: "contemporary",
+        poet: "পার্থ প্রতিম চৌধুরী",
+        keywords: ["পার্থ প্রতিম চৌধুরী", "partha pratim chowdhury"],
+        tracks: [
+          { videoId: "EZtajK3uDDw", title: "ছাড়তে জানতে হয় | পার্থ প্রতিম চৌধুরী | সুমন" }
+        ]
+      },
+      {
+        id: "PLMVdps_556RE",
+        title: "মহাদেব সাহার কবিতা",
+        category: "contemporary",
+        poet: "মহাদেব সাহা",
+        keywords: ["মহাদেব সাহা", "mahadev saha"],
+        tracks: [
+          { videoId: "CTdVZsdf4Wk", title: "এক কোটি বছর হয় তোমাকে দেখি না | মহাদেব সাহা | সুমন" }
+        ]
+      },
+      {
+        id: "PLZBB4ClrIRu4",
+        title: "শিলাজিৎ এর লিখা",
+        category: "contemporary",
+        poet: "শিলাজিৎ",
+        keywords: ["শিলাজিৎ", "shilajit"],
+        tracks: [
+          { videoId: "ktmNPFVVcns", title: "ইন্টারভিউ | শিলাজিৎ | সুমন" }
+        ]
+      },
+      {
+        id: "PLQgkstEVNqHU",
+        title: "গোধুলি শর্মার কবিতা",
+        category: "contemporary",
+        poet: "গোধুলি শর্মা",
+        keywords: ["গোধুলি শর্মা", "godhuli sharma"],
+        tracks: [
+          { videoId: "F7BLQL4ab00", title: "গুলজার তোমাকে | গোধুলি শর্মা | সুমন" }
+        ]
+      },
+      {
+        id: "PLdpojfxsqH_8",
+        title: "দর্পন কবিরের কবিতা",
+        category: "contemporary",
+        poet: "দর্পন কবির",
+        keywords: ["দর্পন কবির", "darpan kabir"],
+        tracks: [
+          { videoId: "GsJWN84iTkU", title: "বসন্ত নয় অবহেলা | দর্পণ কবীর | সুমন" }
+        ]
+      },
+      {
+        id: "PLFouUm0xyW-c",
+        title: "সলিল চৌধুরীর কবিতা",
+        category: "contemporary",
+        poet: "সলিল চৌধুরী",
+        keywords: ["সলিল চৌধুরী", "salil chowdhury"],
+        tracks: [
+          { videoId: "CZ9Zoxwlc5U", title: "শৃঙ্খলা-বিশৃঙ্খলা | সলিল চৌধুরী | সুমন" }
+        ]
+      },
+      {
+        id: "PLASQxnOLVMro",
+        title: "প্রহরীর কবিতা",
+        category: "contemporary",
+        poet: "শামসুল হুদা (প্রহরী)",
+        keywords: ["প্রহরী", "prohori", "শামসুল হুদা"],
+        tracks: [
+          { videoId: "yjGMYBddYmA", title: "হাওয়া | শামসুল হুদা | সুমন" }
+        ]
+      },
+      {
+        id: "PLbdi-TgSUoQY",
+        title: "শরৎ কুমার মুখোপাধ্যায়ের কবিতা",
+        category: "contemporary",
+        poet: "শরৎ কুমার মুখোপাধ্যায়",
+        keywords: ["শরৎ কুমার মুখোপাধ্যায়", "sharat kumar mukhopadhyay"],
+        tracks: [
+          { videoId: "8FF_7Vsa4og", title: "যদি প্রেম থাকে | শরৎকুমার মুখোপাধ্যায় | সুমন" }
+        ]
+      },
+      {
+        id: "PLKY_Fxj4Y3rY",
+        title: "রামিসা মালিয়াতের লিখা",
+        category: "contemporary",
+        poet: "রামিসা মালিয়াত",
+        keywords: ["রামিসা মালিয়াত", "ramisa maliat"],
+        tracks: [
+          { videoId: "-xbMaM2ObuI", title: "প্রিয় আনুশা | রামিসা মালিয়াত | সুমন" }
+        ]
+      },
+      {
+        id: "PLBDjUcvUNPaU",
+        title: "পৃথ্বীরাজ চৌধুরীর কবিতা",
+        category: "contemporary",
+        poet: "পৃথ্বীরাজ চৌধুরী",
+        keywords: ["পৃথ্বীরাজ চৌধুরী", "prithviraj chowdhury"],
+        tracks: [
+          { videoId: "_kir1Zv8j0c", title: "ইতি অপু | পথের পাচালী | সত্যজিৎ রায় | সুমন" }
+        ]
+      },
+      {
+        id: "PLI2w9fzS4apE",
+        title: "শিমুল মোস্তাফার কবিতা",
+        category: "contemporary",
+        poet: "শিমুল মোস্তাফা",
+        keywords: ["শিমুল মোস্তাফা", "shimul moustafa"],
+        tracks: [
+          { videoId: "Wp3xCDnZ0zE", title: "একবার চলে গেলে | শিমুল মোস্তাফা | সুমন" }
+        ]
+      },
+      {
+        id: "PLWsyy5e1O67A",
+        title: "ভাস্কর চৌধুরীর কবিতা",
+        category: "contemporary",
+        poet: "ভাস্কর চৌধুরী",
+        keywords: ["ভাস্কর চৌধুরী", "bhaskar chowdhury"],
+        tracks: [
+          { videoId: "x5E7ot7gyDg", title: "আমার বন্ধু নিরঞ্জন | ভাস্কর চৌধুরী | সুমন" }
+        ]
+      },
+      {
+        id: "PLNixkHVxaPVU",
+        title: "আসাদুজ্জামানের কবিতা",
+        category: "contemporary",
+        poet: "আসাদুজ্জামান",
+        keywords: ["আসাদুজ্জামান", "asaduzzaman"],
+        tracks: [
+          { videoId: "vHQoraHZJ8g", title: "তোমাকে টুকটাক ভালোবাসলে হবে? | আসাদুজ্জামান | সুমন" }
+        ]
+      },
+      {
+        id: "PLeQPuKV1nxY8",
+        title: "হাসান রুবায়েতের কবিতা",
+        category: "contemporary",
+        poet: "হাসান রুবায়েত",
+        keywords: ["হাসান রুবায়েত", "hasan rubayet"],
+        tracks: [
+          { videoId: "yZCTM57qEqQ", title: "মায়ের চিঠি • হাসান রুবায়েত | সুমন" }
+        ]
+      },
+      {
+        id: "PLTbLPZEyA74o",
+        title: "কামরুল ইসলামের কবিতা",
+        category: "contemporary",
+        poet: "কামরুল ইসলাম",
+        keywords: ["কামরুল ইসলাম", "kamrul islam"],
+        tracks: [
+          { videoId: "6oPGO_AsMeE", title: "বিনায়ক • কামরুল ইসলাম • সুমন" }
+        ]
+      },
+      {
+        id: "PLfpaa0TIqP8I",
+        title: "আল নাবিলের কবিতা",
+        category: "contemporary",
+        poet: "আল নাবিল",
+        keywords: ["আল নাবিল", "al nabil"],
+        tracks: [
+          { videoId: "2fJgrWuNe5w", title: "তোমার বোঝা উচিত • আল নাবিল • সুমন" }
+        ]
+      },
+      {
+        id: "PLQA3CV7rFJZU",
+        title: "ইমরুল কায়েসের লিখা",
+        category: "contemporary",
+        poet: "ইমরুল কায়েস",
+        keywords: ["ইমরুল কায়েস", "imrul kayes"],
+        tracks: [
+          { videoId: "ByqP2JouCnI", title: "একটাই জীবন • ইমরুল কায়েস • সুমন" }
+        ]
+      },
+      {
+        id: "PLI08G2ivVt7A",
+        title: "রনজিৎ দাশের কবিতা",
+        category: "contemporary",
+        poet: "রনজিৎ দাশ",
+        keywords: ["রনজিৎ দাশ", "ranjit dash"],
+        tracks: [
+          { videoId: "iXiwBhoDZnk", title: "আমরা নিখুঁত নই | রনজিৎ দাশ | কণ্ঠে সুমন" }
+        ]
+      },
+      {
+        id: "PLDC_p2C_S2uc",
+        title: "নিবারণ চক্রবর্তীর কবিতা",
+        category: "contemporary",
+        poet: "নিবারণ চক্রবর্তী",
+        keywords: ["নিবারণ চক্রবর্তী", "nibaron chakraborty"],
+        tracks: [
+          { videoId: "rd8hUk2wjk8", title: "নিবারণ চক্রবর্তীর কবিতা | সুমন" }
+        ]
+      },
+      {
+        id: "PLdXmWXC68UPw",
+        title: "সুনীল সাইফুল্লাহর কবিতা",
+        category: "contemporary",
+        poet: "সুনীল সাইফুল্লাহ",
+        keywords: ["সুনীল সাইফুল্লাহ", "sunil saifullah", "সকাল হলে একটি বাড়ি"],
+        tracks: [
+          { videoId: "Keep3MLSykM", title: "সকাল হলে একটি বাড়ি ছেড়ে চলে যাবো | সুনীল সাইফুল্লাহ | সুমন" }
+        ]
+      },
+      {
+        id: "PLM0t499tLgwk",
+        title: "রজতশুভ মজুমদারের কবিতা",
+        category: "contemporary",
+        poet: "রজতশুভ্র মজুমদার",
+        keywords: ["রজতশুভ্র মজুমদার", "rajatshubhra majumdar"],
+        tracks: [
+          { videoId: "N5znlgyS63E", title: "দাগ | রজতশুভ্র মজুমদার | Dr Sumon" }
+        ]
+      },
+      {
+        id: "PLTysTYKvLkLY",
+        title: "তানি তামান্নার কবিতা",
+        category: "contemporary",
+        poet: "তানি তামান্না",
+        keywords: ["তানি তামান্না", "tani tamanna"],
+        tracks: [
+          { videoId: "j-2tSsCturc", title: "প্রলাপ | তানি তামান্না | সুমন" }
+        ]
+      },
+      {
+        id: "PLfNcRvXLoJgU",
+        title: "নচিকেতা চক্রবর্তীর কবিতা",
+        category: "contemporary",
+        poet: "নচিকেতা চক্রবর্তী",
+        keywords: ["নচিকেতা চক্রবর্তী", "nachiketa chakraborty"],
+        tracks: [
+          { videoId: "73S0-zUzz4A", title: "অনির্বাণ আমার বন্ধু | নচিকেতা চক্রবর্তী | সুমন" }
+        ]
+      },
+      {
+        id: "PLYUxufhtIuqE",
+        title: "আবুল হাসানের কবিতা",
+        category: "contemporary",
+        poet: "আবুল হাসান",
+        keywords: ["আবুল হাসান", "abul hasan"],
+        tracks: [
+          { videoId: "NjGOcGbJT7c", title: "একটা কিছু মারাত্মক ঘটছে কোথাও | আবুল হাসান | সুমন" }
+        ]
+      },
+      {
+        id: "PLQlbka9rM7rc",
+        title: "রুদ্র মুহাম্মদ শহিদুল্লাহর কবিতা",
+        category: "contemporary",
+        poet: "রুদ্র মুহাম্মদ শহিদুল্লাহ",
+        keywords: ["রুদ্র মুহাম্মদ শহিদুল্লাহ", "rudra muhammad shahidullah"],
+        tracks: [
+          { videoId: "_e-7W2HQFhs", title: "আমি সেই অবহেলা • রুদ্র মুহাম্মদ শহিদুল্লাহ • সুমন" }
+        ]
+      },
+      {
+        id: "PLSA0UgfN-Fsc",
+        title: "সৈয়দ আমীনের কবিতা",
+        category: "contemporary",
+        poet: "সৈয়দ আমীন",
+        keywords: ["সৈয়দ আমীন", "syed amin"],
+        tracks: [
+          { videoId: "D80VtV0iiHo", title: "আমাকে মনে পড়বেই • সৈয়দ আমীন • সুমন" }
+        ]
+      },
+      {
+        id: "PLR8H4rnUwZeU",
+        title: "তারাপদ রায়ের কবিতা",
+        category: "contemporary",
+        poet: "তারাপদ রায়",
+        keywords: ["তারাপদ রায়", "tarapada ray"],
+        tracks: [
+          { videoId: "DX8QBdYLAPs", title: "সব ঠিক হয়ে যাবে • তারাপদ রায় • সুমন" }
+        ]
+      },
+      {
+        id: "PLfLcIKPOKV1U",
+        title: "রুদ্র গোস্বামীর কবিতা",
+        category: "contemporary",
+        poet: "রুদ্র গোস্বামী",
+        keywords: ["রুদ্র গোস্বামী", "rudra goswami"],
+        tracks: [
+          { videoId: "KQGklCEy_SE", title: "ভিখারী • রুদ্র গোস্বামী • সুমন" }
+        ]
+      },
+      {
+        id: "PLF5DoL7d6qOQ",
+        title: "শ্যামল কান্তি দাশের কবিতা",
+        category: "contemporary",
+        poet: "শ্যামল কান্তি দাশ",
+        keywords: ["শ্যামল কান্তি দাশ", "shyamal kanti dash"],
+        tracks: [
+          { videoId: "hkrq9uVoTdU", title: "বিয়ে | শ্যামল কান্তি দাশ | সুমন" }
+        ]
+      },
+      {
+        id: "PLZobY2wsMypE",
+        title: "গোলাম মোহাম্মদের কবিতা",
+        category: "contemporary",
+        poet: "গোলাম মোহাম্মদ",
+        keywords: ["গোলাম মোহাম্মদ", "golam mohammad"],
+        tracks: [
+          { videoId: "XonhtXBAZyA", title: "হিসেব নিকেশ | গোলাম মোহাম্মদ | সুমন" }
+        ]
+      }
+
+    ];
+
+    let currentCategory = 'all';
+    let currentModalPlaylistId = null;
+
+    // Render Playlists Grid
+    function renderPlaylists(list) {
+      const container = document.getElementById('playlists-grid-box');
+      container.innerHTML = '';
+
+      if (list.length === 0) {
+        const query = document.getElementById('pl-search-input').value.trim().toLowerCase();
+        let noticeText = "কোনো প্লেলিস্ট পাওয়া যায়নি।";
+        if (query.includes('নজরুল') || query.includes('nazrul')) {
+          noticeText = "💡 ডা. সুমনের চ্যানেলে এখনো কাজী নজরুল ইসলামের কোনো কবিতা বা প্লেলিস্ট আপলোড করা হয়নি। তবে হুমায়ূন আহমেদ, রবীন্দ্রনাথ, জীবনানন্দ, সুনীল গঙ্গোপাধ্যায় সহ অন্যান্য সংকলন শুনতে পারেন।";
+        }
+        container.innerHTML = `
+          <div class="info-banner">
+            ${noticeText}
+          </div>
+        `;
+        return;
+      }
+
+      list.forEach(pl => {
+        const card = document.createElement('div');
+        card.className = 'pl-card';
+        card.onclick = () => openModal(pl.id);
+
+        const trackPreview = pl.tracks[0]?.title || 'অডিও ও ভিডিও সংকলন';
+        const trackCount = pl.tracks.length;
+
+        card.innerHTML = `
+          <div>
+            <div class="pl-top-row">
+              <span class="pl-tag">${pl.poet}</span>
+              <span class="pl-count">${trackCount}টি ভিডিও</span>
+            </div>
+            <div class="pl-title">${pl.title}</div>
+            <div class="pl-preview-track">${trackPreview}</div>
+          </div>
+          <div class="pl-action-bar">
+            <span>ভিডিও তালিকা দেখুন</span>
+            <span>▶</span>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    // Filter by Category
+    function filterBy(cat, btn) {
+      currentCategory = cat;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      applyFilters();
+    }
+
+    // Live Search
+    function handleSearch() {
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const q = document.getElementById('pl-search-input').value.toLowerCase().trim();
+      let results = allPlaylists;
+
+      if (currentCategory !== 'all') {
+        results = results.filter(p => p.category === currentCategory);
+      }
+
+      if (q) {
+        results = results.filter(p => {
+          const matchTitle = p.title.toLowerCase().includes(q);
+          const matchPoet = p.poet.toLowerCase().includes(q);
+          const matchKw = p.keywords.some(k => k.toLowerCase().includes(q));
+          const matchTrack = p.tracks.some(t => t.title.toLowerCase().includes(q));
+          return matchTitle || matchPoet || matchKw || matchTrack;
+        });
+      }
+
+      renderPlaylists(results);
+    }
+
+    // Top Featured Video Switcher
+    function switchFeaturedVideo(videoId, title, btn) {
+      document.getElementById('featured-iframe').src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+      document.getElementById('featured-now-label').innerText = title;
+      document.querySelectorAll('.switch-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+    }
+
+    // Open Modal
+    function openModal(playlistId) {
+      const pl = allPlaylists.find(p => p.id === playlistId);
+      if (!pl) return;
+
+      currentModalPlaylistId = playlistId;
+
+      document.getElementById('modal-title').innerText = pl.title;
+      document.getElementById('modal-count-info').innerText = `${pl.tracks.length}টি ভিডিও/অডিও রয়েছে`;
+      
+      const extLink = document.getElementById('modal-yt-full-link');
+      if (pl.id.startsWith('PL')) {
+        extLink.href = `https://www.youtube.com/playlist?list=${pl.id}`;
+      } else {
+        extLink.href = `https://www.youtube.com/@drsumon200/videos`;
+      }
+
+      // Populate Tracklist
+      const listContainer = document.getElementById('modal-tracklist-items');
+      listContainer.innerHTML = '';
+
+      pl.tracks.forEach((track, idx) => {
+        const item = document.createElement('div');
+        item.id = `modal-track-row-${track.videoId}`;
+        item.className = `track-row ${idx === 0 ? 'active' : ''}`;
+        item.onclick = () => playTrack(track.videoId, track.title);
+
+        item.innerHTML = `
+          <div class="track-num">${idx + 1}</div>
+          <div class="track-name" title="${track.title}">${track.title}</div>
+          <div class="track-icon">▶</div>
+        `;
+        listContainer.appendChild(item);
+      });
+
+      // Play the first video directly
+      if (pl.tracks.length > 0) {
+        playTrack(pl.tracks[0].videoId, pl.tracks[0].title);
+      }
+
+      // Show Modal
+      document.getElementById('playlist-modal-overlay').classList.add('active');
+    }
+
+    function playTrack(videoId, title) {
+      document.getElementById('modal-iframe').src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+      document.getElementById('modal-active-track-title').innerText = title;
+
+      // Highlight active track
+      const pl = allPlaylists.find(p => p.id === currentModalPlaylistId);
+      if (pl) {
+        pl.tracks.forEach(t => {
+          const row = document.getElementById(`modal-track-row-${t.videoId}`);
+          if (row) {
+            if (t.videoId === videoId) {
+              row.classList.add('active');
+            } else {
+              row.classList.remove('active');
+            }
+          }
+        });
+      }
+    }
+
+    function closeModal() {
+      const overlay = document.getElementById('playlist-modal-overlay');
+      overlay.classList.remove('active');
+      document.getElementById('modal-iframe').src = '';
+    }
+
+    // Close on overlay backdrop click
+    document.getElementById('playlist-modal-overlay').addEventListener('click', (e) => {
+      if (e.target.id === 'playlist-modal-overlay') {
+        closeModal();
+      }
+    });
+
+    // Close on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // Initial Load
+    renderPlaylists(allPlaylists);
+  </script>
+</body>
+</html>
