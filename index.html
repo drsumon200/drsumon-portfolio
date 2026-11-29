@@ -323,7 +323,42 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #B63A27;
     }
+
+    /* Bespoke Kochupata & Marigold Cinema Range Sliders */
+    .cinema-range {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 5px;
+      border-radius: 9999px;
+      background: rgba(250, 245, 235, 0.18);
+      outline: none;
+      cursor: pointer;
+    }
+    .cinema-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #F5B727;
+      border: 2px solid #B63A27;
+      box-shadow: 0 0 8px rgba(245, 183, 39, 0.65);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    .cinema-range::-webkit-slider-thumb:hover {
+      transform: scale(1.22);
+    }
+    .cinema-range::-moz-range-thumb {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #F5B727;
+      border: 2px solid #B63A27;
+      cursor: pointer;
+    }
   </style>
+  <script src="https://www.youtube.com/iframe_api" async></script>
 </head>
 <body class="selection:bg-brick-600 selection:text-paper antialiased min-h-screen relative">
 
@@ -553,23 +588,63 @@
             </div>
           </div>
 
-          <!-- 16:9 Cinema Frame -->
-          <div class="relative rounded-2xl overflow-hidden aspect-video bg-black border border-paper/15 shadow-2xl mb-4">
-            <iframe
-              id="hero-youtube-iframe"
-              class="w-full h-full"
-              src="https://www.youtube.com/embed/BT4jCrnSwCQ?enablejsapi=1"
-              title="ডা. মাহমুদুল হাসান সুমন - নির্বাচিত ভিডিও"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen>
-            </iframe>
+          <!-- Custom Bespoke Kochupata Cinema Player (Autoplay OFF) -->
+          <div id="hero-cinema-shell" class="rounded-2xl overflow-hidden bg-[#081710] border border-marigold-400/25 shadow-2xl mb-4">
+            <div class="relative aspect-video bg-black">
+              <div id="hero-yt-mount" class="w-full h-full"></div>
+
+              <!-- Custom Poster Curtain (Covers YouTube's default red chrome until Play is clicked) -->
+              <div id="hero-curtain" onclick="heroPlayerCtrl.play()" class="absolute inset-0 z-10 cursor-pointer group flex flex-col items-center justify-center bg-kochupata-950 transition-opacity duration-300">
+                <img id="hero-curtain-img" src="https://i.ytimg.com/vi/BT4jCrnSwCQ/hqdefault.jpg" alt="ভিডিও প্রিভিউ" class="absolute inset-0 w-full h-full object-cover opacity-75 group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-kochupata-950/90 via-kochupata-950/40 to-kochupata-950/30"></div>
+                <div class="relative z-10 flex flex-col items-center gap-2.5 px-4 text-center">
+                  <div class="w-16 h-16 rounded-full bg-gradient-to-tr from-brick-600 via-marigold-500 to-marigold-300 p-[2px] shadow-2xl group-hover:scale-110 transition-transform">
+                    <div class="w-full h-full rounded-full bg-kochupata-950/90 flex items-center justify-center text-marigold-300">
+                      <i data-lucide="play" class="w-7 h-7 fill-current ml-0.5"></i>
+                    </div>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-kochupata-900/90 border border-marigold-400/40 text-marigold-300 text-[11px] font-bold tracking-wide">
+                    প্লে করতে ক্লিক করুন • Autoplay বন্ধ
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Custom Cinema Control Deck -->
+            <div class="px-3 sm:px-4 py-2.5 bg-[#0A1E15] border-t border-paper/10 space-y-2">
+              <input id="hero-seek" type="range" min="0" max="1000" value="0" oninput="heroPlayerCtrl.seekPreview(this.value)" onchange="heroPlayerCtrl.seekCommit(this.value)" aria-label="ভিডিও টাইমলাইন" class="cinema-range w-full block">
+
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <div class="flex items-center gap-1.5 sm:gap-2">
+                  <button id="hero-play-btn" onclick="heroPlayerCtrl.togglePlay()" title="চালান / থামান" class="w-8 h-8 rounded-full bg-marigold-400 hover:bg-marigold-500 text-kochupata-950 flex items-center justify-center shadow transition-colors cursor-pointer">
+                    <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                  </button>
+                  <button onclick="heroPlayerCtrl.skip(-10)" title="১০ সেকেন্ড পেছনে" class="px-2 py-1 rounded-lg bg-paper/10 hover:bg-brick-600 text-paper text-[11px] font-bold transition-colors cursor-pointer">-10s</button>
+                  <button onclick="heroPlayerCtrl.skip(10)" title="১০ সেকেন্ড সামনে" class="px-2 py-1 rounded-lg bg-paper/10 hover:bg-brick-600 text-paper text-[11px] font-bold transition-colors cursor-pointer">+10s</button>
+                  <span id="hero-time" class="font-sans text-[11px] text-paper/80 tabular-nums ml-1">0:00 / 0:00</span>
+                </div>
+
+                <div class="flex items-center gap-1.5 sm:gap-2">
+                  <div class="hidden sm:flex items-center gap-1.5 bg-paper/5 px-2 py-1 rounded-lg border border-paper/10">
+                    <button id="hero-mute-btn" onclick="heroPlayerCtrl.toggleMute()" title="শব্দ বন্ধ/চালু" class="text-marigold-300 hover:text-paper cursor-pointer">
+                      <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                    </button>
+                    <input id="hero-vol" type="range" min="0" max="100" value="85" oninput="heroPlayerCtrl.setVolume(this.value)" aria-label="ভলিউম" class="cinema-range w-14">
+                  </div>
+                  <button id="hero-speed-btn" onclick="heroPlayerCtrl.cycleSpeed()" title="গতি পরিবর্তন" class="px-2 py-1 rounded-lg bg-kochupata-800 hover:bg-brick-600 border border-marigold-400/30 text-marigold-300 text-[11px] font-bold transition-colors cursor-pointer">1x</button>
+                  <button onclick="heroPlayerCtrl.fullscreen()" title="ফুলস্ক্রিন" class="w-7 h-7 rounded-lg bg-paper/10 hover:bg-kochupata-700 text-paper flex items-center justify-center transition-colors cursor-pointer">
+                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
           </div>
 
           <!-- 4 Thumbnail-Backed Switcher Cards -->
           <div class="space-y-2.5">
             <div class="flex items-center justify-between text-[11px] font-semibold">
               <span class="text-paper/75">বিশেষ নির্বাচিত ৪টি প্রদর্শনী:</span>
-              <span class="text-marigold-300">ক্লিক করলেই পর্দায় চলবে</span>
+              <span class="text-marigold-300">নির্বাচন করে প্লে বাটনে চাপ দিন</span>
             </div>
 
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
@@ -905,17 +980,56 @@
       <!-- Modal Body: Split Player + Tracklist -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 overflow-hidden flex-1">
 
-        <!-- Left: Video Frame + Controls -->
+        <!-- Left: Custom Bespoke Cinema Player + Controls (Autoplay OFF) -->
         <div class="lg:col-span-7 flex flex-col justify-center space-y-3">
-          <div class="relative rounded-2xl overflow-hidden aspect-video bg-black border border-paper/15 shadow-inner">
-            <iframe
-              id="modal-youtube-iframe"
-              class="w-full h-full"
-              src=""
-              title="প্লেলিস্ট প্লেয়ার"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen>
-            </iframe>
+          <div id="modal-cinema-shell" class="rounded-2xl overflow-hidden bg-[#081710] border border-marigold-400/25 shadow-2xl">
+            <div class="relative aspect-video bg-black">
+              <div id="modal-yt-mount" class="w-full h-full"></div>
+
+              <div id="modal-curtain" onclick="modalPlayerCtrl.play()" class="absolute inset-0 z-10 cursor-pointer group flex flex-col items-center justify-center bg-kochupata-950 transition-opacity duration-300">
+                <img id="modal-curtain-img" src="https://i.ytimg.com/vi/gzaVGND5H9E/hqdefault.jpg" alt="প্লেলিস্ট ভিডিও" class="absolute inset-0 w-full h-full object-cover opacity-75 group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-kochupata-950/90 via-kochupata-950/40 to-kochupata-950/30"></div>
+                <div class="relative z-10 flex flex-col items-center gap-2 px-4 text-center">
+                  <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-brick-600 via-marigold-500 to-marigold-300 p-[2px] shadow-2xl group-hover:scale-110 transition-transform">
+                    <div class="w-full h-full rounded-full bg-kochupata-950/90 flex items-center justify-center text-marigold-300">
+                      <i data-lucide="play" class="w-6 h-6 fill-current ml-0.5"></i>
+                    </div>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-kochupata-900/90 border border-marigold-400/40 text-marigold-300 text-[11px] font-bold">
+                    শুনতে বা দেখতে ক্লিক করুন
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Modal Custom Control Deck -->
+            <div class="px-3 sm:px-4 py-2.5 bg-[#0A1E15] border-t border-paper/10 space-y-2">
+              <input id="modal-seek" type="range" min="0" max="1000" value="0" oninput="modalPlayerCtrl.seekPreview(this.value)" onchange="modalPlayerCtrl.seekCommit(this.value)" aria-label="প্লেলিস্ট টাইমলাইন" class="cinema-range w-full block">
+
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <div class="flex items-center gap-1.5 sm:gap-2">
+                  <button id="modal-play-btn" onclick="modalPlayerCtrl.togglePlay()" title="চালান / থামান" class="w-8 h-8 rounded-full bg-marigold-400 hover:bg-marigold-500 text-kochupata-950 flex items-center justify-center shadow transition-colors cursor-pointer">
+                    <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                  </button>
+                  <button onclick="modalPlayerCtrl.skip(-10)" title="১০ সেকেন্ড পেছনে" class="px-2 py-1 rounded-lg bg-paper/10 hover:bg-brick-600 text-paper text-[11px] font-bold transition-colors cursor-pointer">-10s</button>
+                  <button onclick="modalPlayerCtrl.skip(10)" title="১০ সেকেন্ড সামনে" class="px-2 py-1 rounded-lg bg-paper/10 hover:bg-brick-600 text-paper text-[11px] font-bold transition-colors cursor-pointer">+10s</button>
+                  <span id="modal-time" class="font-sans text-[11px] text-paper/80 tabular-nums ml-1">0:00 / 0:00</span>
+                </div>
+
+                <div class="flex items-center gap-1.5 sm:gap-2">
+                  <div class="hidden sm:flex items-center gap-1.5 bg-paper/5 px-2 py-1 rounded-lg border border-paper/10">
+                    <button id="modal-mute-btn" onclick="modalPlayerCtrl.toggleMute()" title="শব্দ বন্ধ/চালু" class="text-marigold-300 hover:text-paper cursor-pointer">
+                      <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                    </button>
+                    <input id="modal-vol" type="range" min="0" max="100" value="85" oninput="modalPlayerCtrl.setVolume(this.value)" aria-label="ভলিউম" class="cinema-range w-14">
+                  </div>
+                  <button id="modal-speed-btn" onclick="modalPlayerCtrl.cycleSpeed()" title="গতি পরিবর্তন" class="px-2 py-1 rounded-lg bg-kochupata-800 hover:bg-brick-600 border border-marigold-400/30 text-marigold-300 text-[11px] font-bold transition-colors cursor-pointer">1x</button>
+                  <button onclick="modalPlayerCtrl.fullscreen()" title="ফুলস্ক্রিন" class="w-7 h-7 rounded-lg bg-paper/10 hover:bg-kochupata-700 text-paper flex items-center justify-center transition-colors cursor-pointer">
+                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
           </div>
 
           <div class="p-3 rounded-2xl bg-kochupata-950/60 border border-paper/10 flex flex-wrap items-center justify-between gap-2 text-xs">
@@ -2510,9 +2624,335 @@
       }, 10);
     }
 
+    // =========================================================================
+    // Custom Kochupata & Marigold YouTube Cinema Player Controller (Autoplay OFF)
+    // =========================================================================
+    const SPEED_STEPS = [1, 1.25, 1.5, 0.75];
+
+    function formatPlayerTime(sec) {
+      if (!sec || isNaN(sec)) return '0:00';
+      const total = Math.floor(sec);
+      const mins = Math.floor(total / 60);
+      const secs = total % 60;
+      return `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+    }
+
+    class CinemaPlayer {
+      constructor({ mountId, curtainId, curtainImgId, playBtnId, seekId, timeId, muteBtnId, volId, speedBtnId, shellId, initialVideoId }) {
+        this.mountId = mountId;
+        this.curtainId = curtainId;
+        this.curtainImgId = curtainImgId;
+        this.playBtnId = playBtnId;
+        this.seekId = seekId;
+        this.timeId = timeId;
+        this.muteBtnId = muteBtnId;
+        this.volId = volId;
+        this.speedBtnId = speedBtnId;
+        this.shellId = shellId;
+        this.currentVideoId = initialVideoId;
+        this.player = null;
+        this.ready = false;
+        this.isSeeking = false;
+        this.isPlaying = false;
+        this.speedIdx = 0;
+        this.pollTimer = null;
+        this.fallbackRendered = false;
+      }
+
+      initYT() {
+        if (this.player || typeof YT === 'undefined' || !YT.Player) return;
+        this.player = new YT.Player(this.mountId, {
+          videoId: this.currentVideoId || '',
+          width: '100%',
+          height: '100%',
+          playerVars: {
+            autoplay: 0,
+            controls: 0,
+            rel: 0,
+            modestbranding: 1,
+            iv_load_policy: 3,
+            playsinline: 1
+          },
+          events: {
+            onReady: (e) => {
+              this.ready = true;
+              const volInput = document.getElementById(this.volId);
+              if (volInput) e.target.setVolume(Number(volInput.value));
+              if (this.currentVideoId) {
+                e.target.cueVideoById(this.currentVideoId);
+              }
+            },
+            onStateChange: (e) => {
+              // 1 = PLAYING, 2 = PAUSED, 0 = ENDED, 5 = CUED
+              if (e.data === YT.PlayerState.PLAYING) {
+                this.isPlaying = true;
+                this.hideCurtain();
+                this.updatePlayIcon(true);
+                this.startPolling();
+              } else if (e.data === YT.PlayerState.PAUSED) {
+                this.isPlaying = false;
+                this.updatePlayIcon(false);
+                this.stopPolling();
+              } else if (e.data === YT.PlayerState.ENDED) {
+                this.isPlaying = false;
+                this.updatePlayIcon(false);
+                this.stopPolling();
+                this.showCurtain();
+              }
+            }
+          }
+        });
+      }
+
+      cue(videoId) {
+        this.currentVideoId = videoId;
+        this.isPlaying = false;
+        this.stopPolling();
+        this.updatePlayIcon(false);
+        this.resetTimeline();
+        const curtainImg = document.getElementById(this.curtainImgId);
+        if (curtainImg && videoId) {
+          curtainImg.src = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+        }
+        this.showCurtain();
+
+        if (this.ready && this.player && typeof this.player.cueVideoById === 'function') {
+          this.player.cueVideoById(videoId);
+        } else if (this.fallbackRendered) {
+          const mount = document.getElementById(this.mountId);
+          if (mount) {
+            mount.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${videoId}?autoplay=0&rel=0&modestbranding=1" allow="clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+          }
+        }
+      }
+
+      play() {
+        if (this.ready && this.player && typeof this.player.playVideo === 'function') {
+          this.hideCurtain();
+          this.player.playVideo();
+        } else {
+          // Graceful fallback if YouTube IFrame API is unavailable/blocked
+          this.fallbackRendered = true;
+          this.hideCurtain();
+          const mount = document.getElementById(this.mountId);
+          if (mount && this.currentVideoId) {
+            mount.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${this.currentVideoId}?autoplay=1&rel=0&modestbranding=1" allow="autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+          }
+        }
+      }
+
+      pause() {
+        if (this.ready && this.player && typeof this.player.pauseVideo === 'function') {
+          this.player.pauseVideo();
+        }
+      }
+
+      stop() {
+        this.isPlaying = false;
+        this.stopPolling();
+        this.updatePlayIcon(false);
+        this.resetTimeline();
+        this.showCurtain();
+        if (this.ready && this.player && typeof this.player.stopVideo === 'function') {
+          this.player.stopVideo();
+        } else if (this.fallbackRendered) {
+          const mount = document.getElementById(this.mountId);
+          if (mount) mount.innerHTML = '';
+        }
+      }
+
+      togglePlay() {
+        if (this.isPlaying) {
+          this.pause();
+        } else {
+          this.play();
+        }
+      }
+
+      skip(seconds) {
+        if (!this.ready || !this.player || typeof this.player.getCurrentTime !== 'function') return;
+        const cur = this.player.getCurrentTime() || 0;
+        const dur = this.player.getDuration() || 0;
+        const next = Math.max(0, Math.min(dur, cur + seconds));
+        this.player.seekTo(next, true);
+        this.syncTimeline();
+      }
+
+      seekPreview(val) {
+        this.isSeeking = true;
+        this.paintSeekBar(val);
+        if (this.ready && this.player && typeof this.player.getDuration === 'function') {
+          const dur = this.player.getDuration() || 0;
+          const t = (val / 1000) * dur;
+          const timeEl = document.getElementById(this.timeId);
+          if (timeEl) timeEl.innerText = `${formatPlayerTime(t)} / ${formatPlayerTime(dur)}`;
+        }
+      }
+
+      seekCommit(val) {
+        this.isSeeking = false;
+        if (this.ready && this.player && typeof this.player.getDuration === 'function') {
+          const dur = this.player.getDuration() || 0;
+          this.player.seekTo((val / 1000) * dur, true);
+        }
+      }
+
+      setVolume(val) {
+        const v = Number(val);
+        if (this.ready && this.player && typeof this.player.setVolume === 'function') {
+          this.player.unMute();
+          this.player.setVolume(v);
+        }
+        this.updateMuteIcon(v === 0);
+      }
+
+      toggleMute() {
+        if (!this.ready || !this.player) return;
+        if (this.player.isMuted()) {
+          this.player.unMute();
+          this.updateMuteIcon(false);
+        } else {
+          this.player.mute();
+          this.updateMuteIcon(true);
+        }
+      }
+
+      cycleSpeed() {
+        this.speedIdx = (this.speedIdx + 1) % SPEED_STEPS.length;
+        const rate = SPEED_STEPS[this.speedIdx];
+        const btn = document.getElementById(this.speedBtnId);
+        if (btn) btn.innerText = `${rate}x`;
+        if (this.ready && this.player && typeof this.player.setPlaybackRate === 'function') {
+          this.player.setPlaybackRate(rate);
+        }
+      }
+
+      fullscreen() {
+        const shell = document.getElementById(this.shellId);
+        if (!shell) return;
+        if (document.fullscreenElement) {
+          document.exitFullscreen().catch(() => {});
+        } else if (shell.requestFullscreen) {
+          shell.requestFullscreen().catch(() => {});
+        }
+      }
+
+      hideCurtain() {
+        const c = document.getElementById(this.curtainId);
+        if (c) {
+          c.classList.add('opacity-0', 'pointer-events-none');
+        }
+      }
+
+      showCurtain() {
+        const c = document.getElementById(this.curtainId);
+        if (c) {
+          c.classList.remove('opacity-0', 'pointer-events-none');
+        }
+      }
+
+      updatePlayIcon(playing) {
+        const btn = document.getElementById(this.playBtnId);
+        if (!btn) return;
+        btn.innerHTML = playing
+          ? '<i data-lucide="pause" class="w-4 h-4 fill-current"></i>'
+          : '<i data-lucide="play" class="w-4 h-4 fill-current"></i>';
+        lucide.createIcons();
+      }
+
+      updateMuteIcon(muted) {
+        const btn = document.getElementById(this.muteBtnId);
+        if (!btn) return;
+        btn.innerHTML = muted
+          ? '<i data-lucide="volume-x" class="w-3.5 h-3.5"></i>'
+          : '<i data-lucide="volume-2" class="w-3.5 h-3.5"></i>';
+        lucide.createIcons();
+      }
+
+      paintSeekBar(val) {
+        const seekEl = document.getElementById(this.seekId);
+        if (!seekEl) return;
+        const pct = Math.max(0, Math.min(100, (Number(val) / 1000) * 100));
+        seekEl.style.background = `linear-gradient(to right, #F5B727 0%, #B63A27 ${pct}%, rgba(250, 245, 235, 0.18) ${pct}%)`;
+      }
+
+      resetTimeline() {
+        const seekEl = document.getElementById(this.seekId);
+        const timeEl = document.getElementById(this.timeId);
+        if (seekEl) {
+          seekEl.value = 0;
+          this.paintSeekBar(0);
+        }
+        if (timeEl) timeEl.innerText = '0:00 / 0:00';
+      }
+
+      syncTimeline() {
+        if (this.isSeeking || !this.ready || !this.player || typeof this.player.getCurrentTime !== 'function') return;
+        const cur = this.player.getCurrentTime() || 0;
+        const dur = this.player.getDuration() || 0;
+        const seekEl = document.getElementById(this.seekId);
+        const timeEl = document.getElementById(this.timeId);
+        if (dur > 0 && seekEl) {
+          const val = Math.round((cur / dur) * 1000);
+          seekEl.value = val;
+          this.paintSeekBar(val);
+        }
+        if (timeEl) {
+          timeEl.innerText = `${formatPlayerTime(cur)} / ${formatPlayerTime(dur)}`;
+        }
+      }
+
+      startPolling() {
+        this.stopPolling();
+        this.pollTimer = setInterval(() => this.syncTimeline(), 250);
+      }
+
+      stopPolling() {
+        if (this.pollTimer) {
+          clearInterval(this.pollTimer);
+          this.pollTimer = null;
+        }
+      }
+    }
+
+    const heroPlayerCtrl = new CinemaPlayer({
+      mountId: 'hero-yt-mount',
+      curtainId: 'hero-curtain',
+      curtainImgId: 'hero-curtain-img',
+      playBtnId: 'hero-play-btn',
+      seekId: 'hero-seek',
+      timeId: 'hero-time',
+      muteBtnId: 'hero-mute-btn',
+      volId: 'hero-vol',
+      speedBtnId: 'hero-speed-btn',
+      shellId: 'hero-cinema-shell',
+      initialVideoId: 'BT4jCrnSwCQ'
+    });
+
+    const modalPlayerCtrl = new CinemaPlayer({
+      mountId: 'modal-yt-mount',
+      curtainId: 'modal-curtain',
+      curtainImgId: 'modal-curtain-img',
+      playBtnId: 'modal-play-btn',
+      seekId: 'modal-seek',
+      timeId: 'modal-time',
+      muteBtnId: 'modal-mute-btn',
+      volId: 'modal-vol',
+      speedBtnId: 'modal-speed-btn',
+      shellId: 'modal-cinema-shell',
+      initialVideoId: ''
+    });
+
+    window.onYouTubeIframeAPIReady = function() {
+      heroPlayerCtrl.initYT();
+      modalPlayerCtrl.initYT();
+    };
+    if (window.YT && window.YT.Player) {
+      window.onYouTubeIframeAPIReady();
+    }
+
     function playModalTrack(videoId, title, idx = null) {
-      const iframe = document.getElementById('modal-youtube-iframe');
-      iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+      modalPlayerCtrl.cue(videoId);
       document.getElementById('modal-active-track-name').innerText = title;
 
       const pl = playlistsData.find(p => p.id === activePlaylistId);
@@ -2547,12 +2987,11 @@
     function closePlaylistModal() {
       const modal = document.getElementById('playlist-modal');
       const box = document.getElementById('playlist-modal-box');
-      const iframe = document.getElementById('modal-youtube-iframe');
 
       modal.classList.add('opacity-0');
       box.classList.add('scale-95');
       setTimeout(() => {
-        iframe.src = '';
+        modalPlayerCtrl.stop();
         modal.classList.add('hidden');
       }, 300);
     }
@@ -2568,10 +3007,9 @@
       }
     });
 
-    // Switch Top Featured Video & Highlight Active Button
+    // Switch Top Featured Video (Autoplay OFF — cues cleanly with custom curtain)
     function switchFeaturedVideo(videoId, title, tag, btn) {
-      const iframe = document.getElementById('hero-youtube-iframe');
-      iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+      heroPlayerCtrl.cue(videoId);
       document.getElementById('featured-video-title').innerText = title;
       document.getElementById('featured-video-tag').innerText = tag;
 

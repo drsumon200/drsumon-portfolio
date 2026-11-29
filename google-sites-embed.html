@@ -1884,7 +1884,7 @@
     }
 
     function switchFeaturedVideo(videoId, title, btn) {
-      document.getElementById('featured-iframe').src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+      document.getElementById('featured-iframe').src = `https://www.youtube.com/embed/${videoId}?autoplay=0&rel=0&modestbranding=1`;
       document.getElementById('featured-now-label').innerText = title;
       document.querySelectorAll('.switch-btn').forEach(b => b.classList.remove('active'));
       if (btn) btn.classList.add('active');
@@ -1930,7 +1930,7 @@
     }
 
     function playTrack(videoId, title) {
-      document.getElementById('modal-iframe').src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+      document.getElementById('modal-iframe').src = `https://www.youtube.com/embed/${videoId}?autoplay=0&rel=0&modestbranding=1`;
       document.getElementById('modal-active-track-title').innerText = title;
       const pl = allPlaylists.find(p => p.id === currentModalPlaylistId);
       if (pl) {
