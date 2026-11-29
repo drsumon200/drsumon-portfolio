@@ -1,205 +1,214 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="bn">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ডা. মাহমুদুল হাসান সুমন | ব্যক্তিগত আর্কাইভ</title>
-  
-  <!-- Fonts -->
+  <title>ডা. মাহমুদুল হাসান সুমন | কাব্য ও চলচ্চিত্র আর্কাইভ</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+    :root {
+      --paper: #FAF5EB;
+      --paper-warm: #F2E9D8;
+      --card: #FFFDF8;
+      --kochupata-950: #0A1E15;
+      --kochupata-900: #0E291D;
+      --kochupata-800: #163D2B;
+      --kochupata-700: #1F563E;
+      --kochupata-100: #E3EFE7;
+      --brick-600: #B63A27;
+      --brick-700: #982B1B;
+      --brick-100: #FBEAE6;
+      --marigold-500: #EB8C1E;
+      --marigold-400: #F5B727;
+      --marigold-100: #FFF3D6;
+      --ink: #141F19;
+      --ink-muted: #4A5B51;
     }
-    
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
-      font-family: 'Hind Siliguri', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background-color: #070a13;
-      color: #f1f5f9;
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--paper);
+      color: var(--ink);
       -webkit-font-smoothing: antialiased;
       line-height: 1.5;
       padding: 12px;
     }
-    
-    /* Container */
+
+    .font-editorial {
+      font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;
+    }
+
     .gs-hub {
-      max-width: 1200px;
+      max-width: 1220px;
       margin: 0 auto;
-      background: #080d1a;
-      border-radius: 24px;
+      background: var(--paper);
+      border-radius: 26px;
       padding: 24px 20px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+      border: 1px solid rgba(14, 41, 29, 0.14);
+      box-shadow: 0 22px 50px rgba(14, 41, 29, 0.12);
       position: relative;
       overflow: hidden;
     }
-    
-    /* Glowing ambient spots - Premium Sky Blue Glow */
-    .glow-1 {
-      position: absolute;
-      top: -80px;
-      left: 10%;
-      width: 320px;
-      height: 320px;
-      background: radial-gradient(circle, rgba(14, 165, 233, 0.18) 0%, transparent 70%);
-      pointer-events: none;
-      border-radius: 50%;
-    }
-    .glow-2 {
-      position: absolute;
-      bottom: -80px;
-      right: 10%;
-      width: 340px;
-      height: 340px;
-      background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, transparent 70%);
-      pointer-events: none;
-      border-radius: 50%;
-    }
-    
-    /* Glass Panel */
-    .glass-box {
-      background: rgba(15, 23, 42, 0.65);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 18px;
-    }
-    
-    /* Header Bar */
+
+    /* Header */
     .hub-header {
-      position: relative;
-      z-index: 2;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(14, 41, 29, 0.12);
       margin-bottom: 22px;
     }
-    
+
     .identity-wrap {
       display: flex;
       align-items: center;
       gap: 14px;
     }
-    
+
     .avatar-badge {
-      width: 48px;
-      height: 48px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, #0ea5e9, #0284c7, #38bdf8);
-      padding: 2px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 16px rgba(14, 165, 233, 0.35);
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--brick-600), var(--marigold-400), var(--kochupata-700));
+      padding: 2.5px;
       flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(182, 58, 39, 0.25);
     }
-    .avatar-inner {
+
+    .avatar-badge img {
       width: 100%;
       height: 100%;
-      background: #090d1a;
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #38bdf8;
-      font-weight: 800;
-      font-size: 14px;
-      letter-spacing: 1px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--paper);
+      display: block;
     }
-    
+
     .identity-text h1 {
-      font-size: 22px;
+      font-family: 'Noto Serif Bengali', serif;
+      font-size: 23px;
       font-weight: 800;
-      color: #ffffff;
+      color: var(--kochupata-900);
       line-height: 1.2;
     }
+
     .identity-subtitle {
-      font-size: 14px;
-      color: #38bdf8;
-      font-weight: 600;
+      font-size: 13px;
+      color: var(--brick-600);
+      font-weight: 700;
       display: flex;
       align-items: center;
       gap: 6px;
       margin-top: 2px;
     }
+
     .identity-subtitle .dot {
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: #0ea5e9;
+      background: var(--kochupata-700);
       display: inline-block;
-      box-shadow: 0 0 8px #0ea5e9;
     }
+
     .identity-desc {
       font-size: 12px;
-      color: #94a3b8;
+      color: var(--ink-muted);
       margin-top: 3px;
     }
-    
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-surprise {
+      background: var(--kochupata-800);
+      color: var(--paper);
+      border: 1px solid var(--kochupata-900);
+      padding: 9px 14px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn-surprise:hover {
+      background: var(--marigold-400);
+      color: var(--kochupata-950);
+      border-color: var(--marigold-500);
+    }
+
     .btn-yt-sub {
-      background: linear-gradient(135deg, #dc2626, #e11d48);
-      color: #ffffff;
-      padding: 9px 20px;
+      background: linear-gradient(135deg, var(--brick-600), #D24C35);
+      color: var(--paper);
+      padding: 9px 18px;
       border-radius: 9999px;
       text-decoration: none;
       font-size: 13px;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      box-shadow: 0 6px 20px rgba(220, 38, 38, 0.35);
+      gap: 7px;
+      box-shadow: 0 6px 18px rgba(182, 58, 39, 0.28);
       transition: all 0.2s ease;
-      flex-shrink: 0;
     }
     .btn-yt-sub:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(220, 38, 38, 0.5);
+      background: linear-gradient(135deg, var(--brick-700), var(--brick-600));
     }
 
-    /* Top Featured Section */
+    /* Deep Kochupata Featured Screening Box */
     .featured-box {
-      position: relative;
-      z-index: 2;
+      background: linear-gradient(155deg, #0E291D 0%, #143727 60%, #0B2016 100%);
+      border: 1px solid rgba(245, 183, 39, 0.28);
+      border-radius: 22px;
       padding: 18px;
-      margin-bottom: 26px;
+      margin-bottom: 24px;
+      color: var(--paper);
+      box-shadow: 0 20px 44px -12px rgba(14, 41, 29, 0.35);
     }
-    
+
     .featured-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
       margin-bottom: 12px;
+      flex-wrap: wrap;
     }
+
     .featured-tag {
       font-size: 11px;
       font-weight: 700;
-      color: #38bdf8;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      background: rgba(14, 165, 233, 0.14);
-      padding: 3px 10px;
-      border-radius: 20px;
-      border: 1px solid rgba(14, 165, 233, 0.3);
+      color: var(--kochupata-950);
+      background: var(--marigold-400);
+      padding: 3px 11px;
+      border-radius: 9999px;
     }
+
     .featured-now-title {
+      font-family: 'Noto Serif Bengali', serif;
       font-size: 14px;
       font-weight: 700;
-      color: #ffffff;
+      color: var(--paper);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      max-width: 65%;
+      max-width: 72%;
     }
-    
+
     .video-aspect-wrap {
       position: relative;
       width: 100%;
@@ -207,19 +216,17 @@
       border-radius: 14px;
       overflow: hidden;
       background: #000;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      border: 1px solid rgba(250, 245, 235, 0.16);
     }
+
     .video-aspect-wrap iframe {
       position: absolute;
-      top: 0;
-      left: 0;
+      inset: 0;
       width: 100%;
       height: 100%;
       border: 0;
     }
-    
-    /* 4 Featured Switcher Buttons */
+
     .switcher-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -227,319 +234,464 @@
       margin-top: 14px;
     }
     @media (max-width: 768px) {
-      .switcher-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+      .switcher-grid { grid-template-columns: repeat(2, 1fr); }
     }
+
     .switch-btn {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      padding: 10px 12px;
+      background: rgba(250, 245, 235, 0.06);
+      border: 1px solid rgba(250, 245, 235, 0.14);
       border-radius: 12px;
+      overflow: hidden;
       cursor: pointer;
       text-align: left;
       transition: all 0.2s ease;
-      color: #f1f5f9;
+      color: var(--paper);
+      font-family: inherit;
     }
     .switch-btn:hover {
-      background: rgba(255, 255, 255, 0.07);
-      border-color: rgba(14, 165, 233, 0.4);
+      border-color: var(--marigold-400);
       transform: translateY(-2px);
     }
     .switch-btn.active {
-      background: rgba(14, 165, 233, 0.18);
-      border-color: rgba(14, 165, 233, 0.55);
+      background: rgba(31, 86, 62, 0.75);
+      border: 2px solid var(--marigold-400);
+    }
+    .switch-btn img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+    }
+    .switch-btn-body {
+      padding: 8px 10px;
     }
     .switch-btn .btn-title {
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
-      color: #ffffff;
+      color: var(--paper);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
-    .switch-btn.active .btn-title {
-      color: #7dd3fc;
-    }
+    .switch-btn.active .btn-title { color: var(--marigold-400); }
     .switch-btn .btn-sub {
-      font-size: 11px;
-      color: #94a3b8;
-      margin-top: 2px;
+      font-size: 10px;
+      color: rgba(250, 245, 235, 0.7);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
 
-    /* Playlists Section Header */
-    .playlist-section-header {
-      position: relative;
-      z-index: 2;
-      margin-bottom: 20px;
-    }
-    .badge-collection {
-      font-size: 12px;
-      font-weight: 800;
-      color: #38bdf8;
-      letter-spacing: 0.5px;
-      margin-bottom: 4px;
-      display: inline-flex;
+    /* Quick Poet Ribbon */
+    .poet-ribbon {
+      display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 12px;
+      background: var(--paper-warm);
+      border: 1px solid rgba(14, 41, 29, 0.12);
+      border-radius: 14px;
+      margin-bottom: 22px;
+      scrollbar-width: none;
+    }
+    .poet-ribbon::-webkit-scrollbar { display: none; }
+    .poet-chip {
+      flex-shrink: 0;
+      background: var(--paper);
+      border: 1px solid rgba(14, 41, 29, 0.15);
+      color: var(--kochupata-900);
+      padding: 5px 12px;
+      border-radius: 9999px;
+      font-size: 11px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .poet-chip:hover {
+      background: var(--kochupata-800);
+      color: var(--paper);
+    }
+
+    /* Section Header */
+    .badge-collection {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--brick-600);
+      letter-spacing: 0.4px;
+      margin-bottom: 4px;
     }
     .title-collection {
+      font-family: 'Noto Serif Bengali', serif;
       font-size: 22px;
       font-weight: 800;
-      color: #ffffff;
+      color: var(--kochupata-900);
       line-height: 1.3;
     }
     .desc-collection {
       font-size: 13px;
-      color: #94a3b8;
-      margin-top: 4px;
+      color: var(--ink-muted);
+      margin-top: 3px;
     }
 
-    /* Search and Filter Controls */
     .controls-bar {
-      position: relative;
-      z-index: 2;
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
+      flex-direction: column;
       gap: 12px;
-      margin-top: 16px;
-      margin-bottom: 18px;
+      margin: 16px 0 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(14, 41, 29, 0.1);
     }
-    
+
     .search-box-wrap {
-      flex: 1;
-      min-width: 260px;
       position: relative;
+      width: 100%;
     }
     .search-input {
       width: 100%;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: var(--card);
+      border: 1px solid rgba(14, 41, 29, 0.18);
       border-radius: 12px;
-      padding: 10px 14px 10px 38px;
-      color: #ffffff;
+      padding: 10px 14px 10px 36px;
+      color: var(--ink);
       font-size: 13px;
       font-family: inherit;
       outline: none;
-      transition: all 0.2s ease;
     }
     .search-input:focus {
-      border-color: #0ea5e9;
-      background: rgba(255, 255, 255, 0.07);
-      box-shadow: 0 0 15px rgba(14, 165, 233, 0.25);
+      border-color: var(--brick-600);
+      box-shadow: 0 0 0 3px rgba(245, 183, 39, 0.25);
     }
     .search-icon {
       position: absolute;
       left: 12px;
       top: 50%;
       transform: translateY(-50%);
-      color: #94a3b8;
+      color: var(--kochupata-700);
       font-size: 14px;
       pointer-events: none;
     }
-    
+
+    .sort-bar-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
     .filter-pills {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 6px;
     }
     .filter-btn {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      color: #94a3b8;
-      padding: 6px 14px;
-      border-radius: 8px;
+      background: var(--paper-warm);
+      border: 1px solid rgba(14, 41, 29, 0.12);
+      color: var(--kochupata-900);
+      padding: 6px 12px;
+      border-radius: 10px;
       font-size: 12px;
       font-weight: 600;
       font-family: inherit;
       cursor: pointer;
       transition: all 0.2s ease;
     }
-    .filter-btn:hover {
-      background: rgba(255, 255, 255, 0.08);
-      color: #fff;
-    }
     .filter-btn.active {
-      background: #0ea5e9;
-      color: #ffffff;
-      border-color: #0ea5e9;
-      box-shadow: 0 0 12px rgba(14, 165, 233, 0.4);
+      background: var(--kochupata-800);
+      color: var(--paper);
+      border-color: var(--kochupata-800);
+      font-weight: 700;
     }
 
-    /* Playlists Cards Grid */
-    .playlists-grid {
-      position: relative;
-      z-index: 2;
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-      gap: 12px;
+    .sort-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+      background: var(--paper-warm);
+      padding: 4px 6px;
+      border-radius: 10px;
+      border: 1px solid rgba(14, 41, 29, 0.12);
     }
-    
+    .sort-label {
+      font-size: 11px;
+      color: var(--ink-muted);
+      font-weight: 700;
+      padding: 0 4px;
+    }
+    .sort-pill {
+      background: none;
+      border: none;
+      color: var(--ink-muted);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .sort-pill.active {
+      background: var(--marigold-400);
+      color: var(--kochupata-950);
+      font-weight: 800;
+    }
+
+    /* Shelves & Cards */
+    .playlists-shelves-box {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .category-row-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .category-row-title-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .cat-icon-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      background: var(--kochupata-800);
+      color: var(--marigold-400);
+      flex-shrink: 0;
+    }
+    .cat-title-text {
+      font-family: 'Noto Serif Bengali', serif;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--kochupata-900);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .cat-count-badge {
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--brick-700);
+      background: var(--brick-100);
+      padding: 2px 8px;
+      border-radius: 9999px;
+    }
+    .cat-sub-text {
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .scroll-nav-btns { display: flex; gap: 6px; }
+    .nav-arrow-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--paper-warm);
+      border: 1px solid rgba(14, 41, 29, 0.15);
+      color: var(--kochupata-900);
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .nav-arrow-btn:hover {
+      background: var(--kochupata-800);
+      color: var(--paper);
+    }
+
+    .scroll-track {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      scroll-snap-type: x mandatory;
+      padding: 4px 2px 14px;
+      scrollbar-width: none;
+    }
+    .scroll-track::-webkit-scrollbar { display: none; }
+
+    .playlists-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+      gap: 14px;
+    }
+
     .pl-card {
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      border-radius: 14px;
-      padding: 14px;
+      background: var(--card);
+      border: 1px solid rgba(14, 41, 29, 0.12);
+      border-top: 4px solid var(--kochupata-700);
+      border-radius: 16px;
+      overflow: hidden;
       cursor: pointer;
       transition: all 0.25s ease;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      position: relative;
+    }
+    .scroll-card {
+      flex: 0 0 240px;
+      scroll-snap-align: start;
     }
     .pl-card:hover {
-      background: rgba(255, 255, 255, 0.06);
-      border-color: rgba(14, 165, 233, 0.4);
-      transform: translateY(-3px);
-      box-shadow: 0 10px 24px -6px rgba(0, 0, 0, 0.5), 0 0 16px rgba(14, 165, 233, 0.2);
+      transform: translateY(-4px);
+      border-color: var(--brick-600);
+      box-shadow: 0 14px 28px -8px rgba(14, 41, 29, 0.16);
     }
-    .pl-top-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 8px;
+    .pl-thumb-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: var(--kochupata-900);
+      overflow: hidden;
     }
-    .pl-tag {
+    .pl-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .pl-thumb-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10, 30, 21, 0.85) 0%, transparent 65%);
+    }
+    .pl-count-pill {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(14, 41, 29, 0.9);
+      color: var(--marigold-400);
       font-size: 10px;
       font-weight: 700;
-      color: #38bdf8;
-      background: rgba(14, 165, 233, 0.12);
       padding: 2px 8px;
-      border-radius: 6px;
+      border-radius: 9999px;
+      border: 1px solid rgba(245, 183, 39, 0.35);
     }
-    .pl-count {
-      font-size: 11px;
-      color: #94a3b8;
-    }
-    .pl-title {
-      font-size: 14px;
+    .pl-poet-overlay {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      right: 40px;
+      color: var(--paper);
+      font-size: 10px;
       font-weight: 700;
-      color: #ffffff;
-      margin-bottom: 4px;
-      line-height: 1.35;
-    }
-    .pl-card:hover .pl-title {
-      color: #7dd3fc;
-    }
-    .pl-preview-track {
-      font-size: 11px;
-      color: #94a3b8;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      margin-bottom: 10px;
+    }
+    .pl-play-dot {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--marigold-400);
+      color: var(--kochupata-950);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 800;
+    }
+    .pl-body {
+      padding: 12px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .pl-title {
+      font-family: 'Noto Serif Bengali', serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--kochupata-900);
+      line-height: 1.35;
+    }
+    .pl-preview-track {
+      font-size: 11px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .pl-action-bar {
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      border-top: 1px solid rgba(14, 41, 29, 0.08);
       padding-top: 8px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       font-size: 11px;
-      color: #38bdf8;
-      font-weight: 600;
+      color: var(--brick-600);
+      font-weight: 700;
     }
 
-    /* Informative Notification Banner */
-    .info-banner {
-      grid-column: 1 / -1;
-      background: rgba(14, 165, 233, 0.1);
-      border: 1px solid rgba(14, 165, 233, 0.35);
-      padding: 16px;
-      border-radius: 14px;
-      text-align: center;
-      color: #bae6fd;
-      font-size: 13px;
-      line-height: 1.6;
-    }
-
-    /* In-Page Modal / Lightbox */
+    /* Modal */
     .modal-overlay {
       position: fixed;
       inset: 0;
       z-index: 9999;
-      background: rgba(2, 6, 16, 0.88);
-      backdrop-filter: blur(24px);
-      -webkit-backdrop-filter: blur(24px);
+      background: rgba(10, 26, 19, 0.88);
+      backdrop-filter: blur(18px);
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 16px;
+      padding: 14px;
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.25s ease;
     }
-    .modal-overlay.active {
-      opacity: 1;
-      pointer-events: auto;
-    }
+    .modal-overlay.active { opacity: 1; pointer-events: auto; }
     .modal-card {
-      background: #0b1120;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), 0 0 40px rgba(14, 165, 233, 0.2);
-      border-radius: 20px;
+      background: linear-gradient(160deg, #0E291D 0%, #091B13 100%);
+      border: 1px solid rgba(245, 183, 39, 0.35);
+      border-radius: 22px;
       width: 100%;
       max-width: 980px;
       max-height: 92vh;
       display: flex;
       flex-direction: column;
       overflow: hidden;
-      transform: scale(0.96);
-      transition: transform 0.25s ease;
+      color: var(--paper);
     }
-    .modal-overlay.active .modal-card {
-      transform: scale(1);
-    }
-    
-    /* Modal Header */
     .modal-header {
       padding: 14px 18px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(250, 245, 235, 0.12);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      background: rgba(15, 23, 42, 0.6);
       gap: 12px;
     }
     .modal-title-box h3 {
-      font-size: 16px;
+      font-family: 'Noto Serif Bengali', serif;
+      font-size: 17px;
       font-weight: 800;
-      color: #ffffff;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      color: var(--paper);
     }
     .modal-title-box span {
       font-size: 12px;
-      color: #38bdf8;
+      color: var(--marigold-400);
       font-weight: 600;
     }
     .modal-close-btn {
-      background: rgba(255, 255, 255, 0.08);
+      background: rgba(250, 245, 235, 0.12);
       border: none;
-      color: #ffffff;
-      width: 32px;
-      height: 32px;
+      color: var(--paper);
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
       cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
       font-size: 16px;
-      transition: all 0.2s;
-      flex-shrink: 0;
     }
-    .modal-close-btn:hover {
-      background: rgba(239, 68, 68, 0.25);
-      color: #f87171;
-    }
+    .modal-close-btn:hover { background: var(--brick-600); }
 
-    /* Modal Content: Split Grid */
     .modal-content-grid {
       display: grid;
       grid-template-columns: 1.35fr 1fr;
@@ -549,16 +701,7 @@
       flex: 1;
     }
     @media (max-width: 768px) {
-      .modal-content-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-    
-    /* Left: Video Player */
-    .modal-player-box {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
+      .modal-content-grid { grid-template-columns: 1fr; }
     }
     .modal-aspect-video {
       position: relative;
@@ -567,220 +710,130 @@
       border-radius: 12px;
       overflow: hidden;
       background: #000;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
-      border: 1px solid rgba(255, 255, 255, 0.08);
     }
     .modal-aspect-video iframe {
       position: absolute;
-      top: 0;
-      left: 0;
+      inset: 0;
       width: 100%;
       height: 100%;
       border: 0;
     }
     .modal-playing-now {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      padding: 8px 12px;
-      border-radius: 10px;
+      margin-top: 10px;
+      background: rgba(250, 245, 235, 0.06);
+      border: 1px solid rgba(250, 245, 235, 0.12);
+      padding: 9px 12px;
+      border-radius: 12px;
       font-size: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-    .now-playing-label {
-      font-size: 10px;
-      font-weight: 700;
-      color: #94a3b8;
-      text-transform: uppercase;
     }
     .now-playing-title {
       font-weight: 700;
-      color: #38bdf8;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 280px;
+      color: var(--marigold-400);
+      margin-top: 2px;
     }
-    
-    /* Right: Interactive Tracklist */
     .modal-tracklist-box {
-      background: rgba(0, 0, 0, 0.35);
-      border: 1px solid rgba(255, 255, 255, 0.06);
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(250, 245, 235, 0.1);
       border-radius: 14px;
       padding: 12px;
       display: flex;
       flex-direction: column;
-      overflow: hidden;
-    }
-    .tracklist-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-bottom: 8px;
-      margin-bottom: 10px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-    }
-    .tracklist-header h4 {
-      font-size: 13px;
-      font-weight: 700;
-      color: #ffffff;
-    }
-    .tracklist-header span {
-      font-size: 11px;
-      color: #38bdf8;
-      font-weight: 600;
     }
     .tracks-scroll-area {
       overflow-y: auto;
-      flex: 1;
-      max-height: 270px;
+      max-height: 290px;
       display: flex;
       flex-direction: column;
       gap: 6px;
-      padding-right: 4px;
+      margin-top: 8px;
     }
     .track-row {
       display: flex;
       align-items: center;
-      justify-content: space-between;
       gap: 10px;
-      padding: 9px 12px;
+      padding: 8px 10px;
       border-radius: 10px;
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid rgba(255, 255, 255, 0.05);
+      background: rgba(250, 245, 235, 0.04);
+      border: 1px solid rgba(250, 245, 235, 0.08);
       cursor: pointer;
-      transition: all 0.2s ease;
-      color: #e2e8f0;
-      text-align: left;
-    }
-    .track-row:hover {
-      background: rgba(255, 255, 255, 0.06);
-      border-color: rgba(14, 165, 233, 0.3);
     }
     .track-row.active {
-      background: rgba(14, 165, 233, 0.18);
-      border-color: rgba(14, 165, 233, 0.45);
-      color: #7dd3fc;
+      background: var(--kochupata-800);
+      border: 1.5px solid var(--marigold-400);
     }
-    .track-num {
-      width: 22px;
-      height: 22px;
+    .track-thumb {
+      width: 48px;
+      height: 30px;
       border-radius: 6px;
-      background: rgba(255, 255, 255, 0.08);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 11px;
-      font-weight: 700;
+      object-fit: cover;
       flex-shrink: 0;
-    }
-    .track-row.active .track-num {
-      background: #0ea5e9;
-      color: #ffffff;
     }
     .track-name {
       font-size: 12px;
       font-weight: 600;
+      color: var(--paper);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
       flex: 1;
     }
-    .track-icon {
-      font-size: 11px;
-      opacity: 0.6;
-      flex-shrink: 0;
-    }
-    .track-row.active .track-icon {
-      opacity: 1;
-      color: #38bdf8;
-    }
-
-    /* Modal Footer */
     .modal-footer {
-      padding: 10px 18px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(15, 23, 42, 0.5);
+      padding: 12px 18px;
+      border-top: 1px solid rgba(250, 245, 235, 0.12);
       display: flex;
       align-items: center;
       justify-content: space-between;
       font-size: 12px;
-      color: #94a3b8;
     }
     .modal-yt-ext-link {
-      color: #38bdf8;
+      color: var(--marigold-400);
       text-decoration: none;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-    .modal-yt-ext-link:hover {
-      text-decoration: underline;
+      font-weight: 700;
     }
     .modal-bottom-btn {
-      background: rgba(255, 255, 255, 0.08);
+      background: var(--brick-600);
       border: none;
-      color: #ffffff;
+      color: var(--paper);
       padding: 6px 14px;
       border-radius: 8px;
       cursor: pointer;
       font-family: inherit;
-      font-size: 12px;
-      font-weight: 600;
-    }
-    .modal-bottom-btn:hover {
-      background: rgba(255, 255, 255, 0.15);
+      font-weight: 700;
     }
 
-    /* Footer Hub */
     .hub-footer {
-      position: relative;
-      z-index: 2;
-      margin-top: 24px;
-      padding-top: 14px;
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      margin-top: 28px;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: var(--kochupata-900);
+      color: var(--paper);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       font-size: 12px;
-      color: #64748b;
       gap: 10px;
     }
     .hub-footer a {
-      color: #38bdf8;
+      color: var(--marigold-400);
       text-decoration: none;
-      font-weight: 600;
-    }
-    .hub-footer a:hover {
-      text-decoration: underline;
+      font-weight: 700;
     }
   </style>
 </head>
 <body>
 
-  <div class="gs-hub" id="ds-glass-hub">
-    
-    <!-- Ambient Sky Blue Glows -->
-    <div class="glow-1"></div>
-    <div class="glow-2"></div>
-
-    <!-- Header Section -->
+  <div class="gs-hub">
     <header class="hub-header">
       <div class="identity-wrap">
         <div class="avatar-badge">
-          <div class="avatar-inner">DS</div>
+          <img src="https://yt3.googleusercontent.com/MYGLyKWX1PFuHsQuFToiy-v8BTTa6QzXLCGwC7ORXeyHDbLbVaKbbrQDVj7Y05Bdgx7nh50MbQ=s160-c-k-c0x00ffffff-no-rj" alt="ডা. সুমন">
         </div>
         <div class="identity-text">
           <h1>ডা. মাহমুদুল হাসান সুমন</h1>
           <div class="identity-subtitle">
             <span class="dot"></span>
-            <span>ব্যক্তিগত আর্কাইভ</span>
-            <span style="color: #64748b;">•</span>
-            <span style="color: #94a3b8; font-size: 12px;">@drsumon200</span>
+            <span>কণ্ঠে কবিতা, ফ্রেমে জীবন • @drsumon200</span>
           </div>
           <p class="identity-desc">
             চিকিৎসক (সিলেট এমএজি ওসমানী মেডিকেল কলেজ) ও নিবন্ধিত আবৃত্তিশিল্পী (বাংলাদেশ বেতার সিলেট)
@@ -788,102 +841,115 @@
         </div>
       </div>
 
-      <a href="https://www.youtube.com/@drsumon200?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn-yt-sub">
-        ▶ সাবস্ক্রাইব
-      </a>
+      <div class="header-actions">
+        <button onclick="openRandomRecitation()" class="btn-surprise">দৈবচয়ন আবৃত্তি</button>
+        <a href="https://www.youtube.com/@drsumon200?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn-yt-sub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+          <span>সাবস্ক্রাইব</span>
+        </a>
+      </div>
     </header>
 
-    <!-- Top Featured Player (Startup 4 Videos: পেন্ডুলাম, বনলতা সেন, ORIGAMI, বন্ধুদের গল্প) -->
-    <section class="glass-box featured-box">
+    <section class="featured-box">
       <div class="featured-head">
-        <span class="featured-tag">নির্বাচিত ভিডিও প্লেয়ার</span>
+        <span class="featured-tag">নির্বাচিত প্রেক্ষাগৃহ</span>
         <span class="featured-now-title" id="featured-now-label">পেন্ডুলাম | বাংলা থ্রিলার শর্ট ফিল্ম | নির্মাণ: মাহমুদুল হাসান সুমন</span>
       </div>
 
-      <!-- Main Video Frame -->
       <div class="video-aspect-wrap">
-        <iframe 
-          id="featured-iframe"
-          src="https://www.youtube.com/embed/BT4jCrnSwCQ" 
-          title="ডা. মাহমুদুল হাসান সুমন" 
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-          allowfullscreen>
-        </iframe>
+        <iframe id="featured-iframe" src="https://www.youtube.com/embed/BT4jCrnSwCQ" title="ডা. মাহমুদুল হাসান সুমন" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       </div>
 
-      <!-- 4 Quick Switch Buttons (Exact 4 as requested) -->
       <div class="switcher-grid">
         <button onclick="switchFeaturedVideo('BT4jCrnSwCQ', 'পেন্ডুলাম | বাংলা থ্রিলার শর্ট ফিল্ম | নির্মাণ: মাহমুদুল হাসান সুমন', this)" class="switch-btn active">
-          <div class="btn-title">▶ পেন্ডুলাম</div>
-          <div class="btn-sub">শর্ট ফিল্ম (সুমনের নির্মাণ)</div>
+          <img src="https://i.ytimg.com/vi/BT4jCrnSwCQ/mqdefault.jpg" alt="পেন্ডুলাম">
+          <div class="switch-btn-body">
+            <div class="btn-title">পেন্ডুলাম</div>
+            <div class="btn-sub">শর্ট ফিল্ম</div>
+          </div>
         </button>
         <button onclick="switchFeaturedVideo('gzaVGND5H9E', 'বনলতা সেন | জীবনানন্দ দাশের কালজয়ী কবিতা | মাহমুদুল হাসান সুমন', this)" class="switch-btn">
-          <div class="btn-title">▶ বনলতা সেন</div>
-          <div class="btn-sub">জীবনানন্দ দাশের কবিতা</div>
+          <img src="https://i.ytimg.com/vi/gzaVGND5H9E/mqdefault.jpg" alt="বনলতা সেন">
+          <div class="switch-btn-body">
+            <div class="btn-title">বনলতা সেন</div>
+            <div class="btn-sub">জীবনানন্দ দাশ</div>
+          </div>
         </button>
         <button onclick="switchFeaturedVideo('-kPHr8JeMQU', 'ORIGAMI | One minute Bangla Short Film | Inspired by The Lunchbox', this)" class="switch-btn">
-          <div class="btn-title">▶ ORIGAMI</div>
-          <div class="btn-sub">শর্ট ফিল্ম (Lunchbox)</div>
+          <img src="https://i.ytimg.com/vi/-kPHr8JeMQU/mqdefault.jpg" alt="ORIGAMI">
+          <div class="switch-btn-body">
+            <div class="btn-title">ORIGAMI</div>
+            <div class="btn-sub">শর্ট ফিল্ম</div>
+          </div>
         </button>
         <button onclick="switchFeaturedVideo('dlxpZUbQv1k', 'বন্ধুদের গল্প | IEP | 57th MBBS & 8th BDS | Edited by Sumon', this)" class="switch-btn">
-          <div class="btn-title">▶ বন্ধুদের গল্প</div>
-          <div class="btn-sub">মেডিকেল জীবনের স্মৃতিগাথা</div>
+          <img src="https://i.ytimg.com/vi/dlxpZUbQv1k/mqdefault.jpg" alt="বন্ধুদের গল্প">
+          <div class="switch-btn-body">
+            <div class="btn-title">বন্ধুদের গল্প</div>
+            <div class="btn-sub">57th MBBS SOMC</div>
+          </div>
         </button>
       </div>
     </section>
 
-    <!-- Playlists Hub Section -->
-    <section class="playlist-section-header">
-      <div class="badge-collection">
-        <span>★</span>
-        <span>ইউটিউব চ্যানেলের প্লেলিস্ট কালেকশন</span>
-      </div>
-      <h2 class="title-collection">কবিতা আবৃত্তি, অডিও গল্প ও শর্ট ফিল্মের সকল প্লেলিস্ট</h2>
-      <p class="desc-collection">যেকোনো প্লেলিস্টে ক্লিক করলে সরাসরি এই পেজের ভেতরেই তার সব ভিডিওর তালিকা ও প্লেয়ার ওপেন হবে:</p>
+    <div class="poet-ribbon">
+      <span style="font-size:11px;font-weight:800;color:var(--brick-600);flex-shrink:0;">প্রিয় কবি:</span>
+      <button onclick="quickPoetFilter('জীবনানন্দ')" class="poet-chip">জীবনানন্দ দাশ</button>
+      <button onclick="quickPoetFilter('রবীন্দ্রনাথ')" class="poet-chip">রবীন্দ্রনাথ ঠাকুর</button>
+      <button onclick="quickPoetFilter('হুমায়ূন আহমেদ')" class="poet-chip">হুমায়ূন আহমেদ</button>
+      <button onclick="quickPoetFilter('সুনীল')" class="poet-chip">সুনীল গঙ্গোপাধ্যায়</button>
+      <button onclick="quickPoetFilter('নির্মলেন্দু')" class="poet-chip">নির্মলেন্দু গুণ</button>
+      <button onclick="quickPoetFilter('স্বপ্নীল')" class="poet-chip">স্বপ্নীল চক্রবর্তী</button>
+      <button onclick="quickPoetFilter('হেলাল হাফিজ')" class="poet-chip">হেলাল হাফিজ</button>
+      <button onclick="quickPoetFilter('শর্ট ফিল্ম')" class="poet-chip">শর্ট ফিল্ম</button>
+    </div>
 
-      <!-- Search and Filter Bar -->
+    <section class="playlist-section-header">
+      <div class="badge-collection">সম্পূর্ণ প্লেলিস্ট কালেকশন (৬৫টি • ১২৭টি ট্র্যাক)</div>
+      <h2 class="title-collection">কবিতা আবৃত্তি, অডিও গল্প ও শর্ট ফিল্মের সকল প্লেলিস্ট</h2>
+      <p class="desc-collection">যেকোনো প্লেলিস্টে ক্লিক করলে সরাসরি এই পেজের ভেতরেই তার সব ভিডিওর তালিকা ও প্লেয়ার ওপেন হবে।</p>
+
       <div class="controls-bar">
         <div class="search-box-wrap">
           <span class="search-icon">🔍</span>
-          <input 
-            type="text" 
-            id="pl-search-input" 
-            oninput="handleSearch()" 
-            placeholder="কবি বা কথাসাহিত্যিকের নাম দিয়ে খুঁজুন (যেমন: হুমায়ূন আহমেদ, রবীন্দ্রনাথ, জীবনানন্দ, সুনীল)..."
-            class="search-input"
-          >
+          <input type="text" id="pl-search-input" oninput="handleSearch()" placeholder="কবি বা কথাসাহিত্যিকের নাম দিয়ে খুঁজুন (যেমন: হুমায়ূন আহমেদ, রবীন্দ্রনাথ, জীবনানন্দ, সুনীল)..." class="search-input">
         </div>
 
-        <div class="filter-pills">
-          <button onclick="filterBy('all', this)" class="filter-btn active">সকল সংকলন</button>
-          <button onclick="filterBy('classic', this)" class="filter-btn">ধ্রুপদী ও রবীন্দ্র-জীবনানন্দ</button>
-          <button onclick="filterBy('contemporary', this)" class="filter-btn">আধুনিক ও প্রিয় কবিদের কবিতা</button>
-          <button onclick="filterBy('special', this)" class="filter-btn">উপন্যাস, গান ও জীবনচিত্র</button>
-          <button onclick="filterBy('films', this)" class="filter-btn">শর্ট ফিল্ম</button>
+        <div class="sort-bar-wrap">
+          <div class="filter-pills">
+            <button onclick="filterBy('all', this)" class="filter-btn active">সকল সংকলন</button>
+            <button onclick="filterBy('classic', this)" class="filter-btn">ধ্রুপদী ও রবীন্দ্র-জীবনানন্দ</button>
+            <button onclick="filterBy('contemporary', this)" class="filter-btn">আধুনিক ও প্রিয় কবি</button>
+            <button onclick="filterBy('special', this)" class="filter-btn">উপন্যাস, গান ও জীবনচিত্র</button>
+            <button onclick="filterBy('films', this)" class="filter-btn">শর্ট ফিল্ম</button>
+          </div>
+
+          <div class="sort-group">
+            <span class="sort-label">সাজান:</span>
+            <button onclick="changeSort('most-files', this)" id="sort-embed-most-files" class="sort-pill active">সর্বাধিক ভিডিও</button>
+            <button onclick="changeSort('most-played', this)" id="sort-embed-most-played" class="sort-pill">জনপ্রিয় / প্লে</button>
+            <button onclick="changeSort('last-updated', this)" id="sort-embed-last-updated" class="sort-pill">সর্বশেষ আপডেট</button>
+            <button onclick="changeSort('name', this)" id="sort-embed-name" class="sort-pill">নামানুসারে</button>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Playlists Grid -->
-    <div class="playlists-grid" id="playlists-grid-box">
-      <!-- Populated via JavaScript with Exact Real Tracks -->
-    </div>
+    <div id="playlists-container" class="playlists-shelves-box"></div>
 
-    <!-- Hub Footer -->
     <footer class="hub-footer">
       <span>ডা. মাহমুদুল হাসান সুমন • ব্যক্তিগত ডিজিটাল আর্কাইভ © ২০২৬</span>
       <a href="https://www.youtube.com/@drsumon200" target="_blank" rel="noopener noreferrer">
         ইউটিউবে অফিসিয়াল চ্যানেল (@drsumon200) খুলুন →
       </a>
     </footer>
-
   </div>
 
-  <!-- In-Page Playlist Modal / Lightbox -->
+  <!-- In-Page Modal -->
   <div class="modal-overlay" id="playlist-modal-overlay">
     <div class="modal-card">
-      
-      <!-- Modal Header -->
       <div class="modal-header">
         <div class="modal-title-box">
           <h3 id="modal-title">প্লেলিস্টের নাম</h3>
@@ -892,63 +958,42 @@
         <button class="modal-close-btn" onclick="closeModal()" title="বন্ধ করুন">✕</button>
       </div>
 
-      <!-- Modal Body (Left: Video Player, Right: Interactive Tracklist) -->
       <div class="modal-content-grid">
-        
-        <!-- Player -->
-        <div class="modal-player-box">
+        <div>
           <div class="modal-aspect-video">
-            <iframe 
-              id="modal-iframe"
-              src="" 
-              title="প্লেলিস্ট প্লেয়ার" 
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-              allowfullscreen>
-            </iframe>
+            <iframe id="modal-iframe" src="" title="প্লেলিস্ট প্লেয়ার" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
           </div>
-          
           <div class="modal-playing-now">
-            <div>
-              <span class="now-playing-label">এখন প্লে হচ্ছে:</span>
-              <div class="now-playing-title" id="modal-active-track-title">ভিডিও লোড হচ্ছে...</div>
-            </div>
-            <span style="font-size: 11px; color: #38bdf8; font-weight: 700;">● সরাসরি চলছে</span>
+            <span style="font-size:10px;color:rgba(250,245,235,0.65);text-transform:uppercase;">এখন চলছে:</span>
+            <div class="now-playing-title" id="modal-active-track-title">ভিডিও লোড হচ্ছে...</div>
           </div>
         </div>
 
-        <!-- Tracklist -->
         <div class="modal-tracklist-box">
-          <div class="tracklist-header">
-            <h4>ভিডিও ও অডিওর তালিকা</h4>
-            <span>ক্লিক করলেই চলবে</span>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:8px;border-bottom:1px solid rgba(250,245,235,0.1);">
+            <h4 style="font-size:13px;">ভিডিও ও অডিওর তালিকা</h4>
+            <span style="font-size:11px;color:var(--marigold-400);font-weight:700;">ক্লিক করলেই চলবে</span>
           </div>
-
-          <div class="tracks-scroll-area" id="modal-tracklist-items">
-            <!-- Dynamically populated -->
-          </div>
+          <div class="tracks-scroll-area" id="modal-tracklist-items"></div>
         </div>
-
       </div>
 
-      <!-- Modal Footer -->
       <div class="modal-footer">
         <a id="modal-yt-full-link" href="#" target="_blank" rel="noopener noreferrer" class="modal-yt-ext-link">
           ইউটিউবে সম্পূর্ণ সংকলনটি খুলুন ↗
         </a>
         <button class="modal-bottom-btn" onclick="closeModal()">ফিরে যান</button>
       </div>
-
     </div>
   </div>
 
-  <!-- JavaScript: Playlists Data, Humayun Ahmed Stories, Short Films & Lightbox -->
   <script>
     const allPlaylists = [
 
       {
         id: "humayun-ahmed-audio-stories",
         title: "হুমায়ূন আহমেদের গল্প",
-        category: "special",
+        cat: "special", category: "special",
         poet: "হুমায়ূন আহমেদ",
         keywords: ["হুমায়ূন আহমেদ", "হুমায়ুন", "humayun ahmed", "নন্দিনী", "লিপি", "একটি নীল বোতাম", "একজন ক্রীতদাস", "গল্প", "অডিও গল্প", "রূপা"],
         tracks: [
@@ -962,7 +1007,7 @@
       {
         id: "PLuGlwPvvJfZ6zkjnZKHIZWpyMLFQsuzye",
         title: "ফিল্মোগ্রাফি ও শর্ট ফিল্ম",
-        category: "films",
+        cat: "films", category: "films",
         poet: "মাহমুদুল হাসান সুমন",
         keywords: ["শর্ট ফিল্ম", "short film", "origami", "পেন্ডুলাম", "pendulum", "ভালো থাকিস বন্ধু", "ফুলেশ্বরী", "ফিল্মোগ্রাফি", "filmography"],
         tracks: [
@@ -980,7 +1025,7 @@
       {
         id: "PLIbHgFG_jJF8",
         title: "SOMC Tales",
-        category: "special",
+        cat: "special", category: "special",
         poet: "SOMC Doctors",
         keywords: ["somc tales", "somc", "57th mbbs", "মেডিকেল", "medical", "বন্ধুদের গল্প", "horror night", "intern"],
         tracks: [
@@ -999,8 +1044,8 @@
       },
       {
         id: "PLb9bQUZ0-oE0",
-        title: "Untitled",
-        category: "special",
+        title: "নির্বাচিত আবৃত্তি ও মৌলিক কবিতা (Untitled)",
+        cat: "special", category: "special",
         poet: "মাহমুদুল হাসান সুমন",
         keywords: ["untitled", "সহজ মানুষ", "ইলাবতী", "মালা", "অঞ্জন দত্ত", "anjan dutt"],
         tracks: [
@@ -1018,7 +1063,7 @@
       {
         id: "PLGzOLQxb7Sy4",
         title: "উপন্যাসঃ কাঞ্চন ফুলের কবি",
-        category: "special",
+        cat: "special", category: "special",
         poet: "মাসুদ আহমেদ",
         keywords: ["কাঞ্চন ফুলের কবি", "উপন্যাস", "masud ahmed", "kanchan phooler kobi"],
         tracks: [
@@ -1029,7 +1074,7 @@
       {
         id: "PLafD3idxWFcE",
         title: "সুমনের গান",
-        category: "special",
+        cat: "special", category: "special",
         poet: "ডা. সুমন",
         keywords: ["সুমনের গান", "গান", "song", "একলা থাকা মানুষ", "স্বীকারোক্তি", "রবীন্দ্রসংগীত"],
         tracks: [
@@ -1041,7 +1086,7 @@
       {
         id: "PLe9nk-J_Z-o0",
         title: "বিবাহ ডাইরিজ",
-        category: "special",
+        cat: "special", category: "special",
         poet: "স্মৃতিগাথা",
         keywords: ["বিবাহ ডাইরিজ", "bibaha diaries", "wedding"],
         tracks: [
@@ -1051,7 +1096,7 @@
       {
         id: "PLEX7u3RI6r-E",
         title: "Travel Vlog",
-        category: "special",
+        cat: "special", category: "special",
         poet: "ডা. সুমন",
         keywords: ["travel vlog", "travel", "vlog", "sylhet", "ভ্রমণ"],
         tracks: [
@@ -1063,7 +1108,7 @@
       {
         id: "PLuGlwPvvJfZ4GNIRMru-ArAwI_ADozarz",
         title: "Thriller",
-        category: "special",
+        cat: "special", category: "special",
         poet: "তাহমিনা জাফর",
         keywords: ["thriller", "মেঘ পোড়াদের ঘর", "audio story", "tahmina zafar"],
         tracks: [
@@ -1073,7 +1118,7 @@
       {
         id: "PLuGlwPvvJfZ5Y9RrKgE-JF6gHt7IEg1WG",
         title: "কুমরান নাহারের গল্প",
-        category: "special",
+        cat: "special", category: "special",
         poet: "কুমরান নাহার",
         keywords: ["কুমরান নাহার", "qumrun naher", "গন্তব্য", "destination"],
         tracks: [
@@ -1083,7 +1128,7 @@
       {
         id: "PLHB-gNiUtn0o",
         title: "পুষ্পিকার গান",
-        category: "special",
+        cat: "special", category: "special",
         poet: "পুষ্পিকা",
         keywords: ["পুষ্পিকা", "pushpika", "গান"],
         tracks: [
@@ -1093,7 +1138,7 @@
       {
         id: "PLMffP-dGmPwI",
         title: "মনোলগ - জীবন আসলে কেমন?",
-        category: "special",
+        cat: "special", category: "special",
         poet: "ডা. সুমন",
         keywords: ["মনোলগ", "monologue", "জীবন", "ডিসকভারি"],
         tracks: [
@@ -1103,7 +1148,7 @@
       {
         id: "PLSU3uep4vouA",
         title: "সুমনের কবিতা",
-        category: "special",
+        cat: "special", category: "special",
         poet: "ডা. সুমন",
         keywords: ["সুমনের কবিতা", "চুরি", "অনুকবিতা"],
         tracks: [
@@ -1114,7 +1159,7 @@
       {
         id: "PLXXyLjnn882s",
         title: "জীবনানন্দ দাশের কবিতা",
-        category: "classic",
+        cat: "classic", category: "classic",
         poet: "জীবনানন্দ দাশ",
         keywords: ["জীবনানন্দ", "jibanananda", "বনলতা সেন", "bonolota sen", "অনন্ত জীবন"],
         tracks: [
@@ -1125,7 +1170,7 @@
       {
         id: "PLG_jKsB9y-n4",
         title: "রবীন্দ্রনাথ ঠাকুরের কবিতা",
-        category: "classic",
+        cat: "classic", category: "classic",
         poet: "রবীন্দ্রনাথ ঠাকুর",
         keywords: ["রবীন্দ্রনাথ", "ঠাকুর", "rabindranath", "tagore", "ছোট-বড়"],
         tracks: [
@@ -1135,7 +1180,7 @@
       {
         id: "PLeBxyQ_p-4cM",
         title: "সুনীল গঙ্গোপাধ্যায়ের কবিতা",
-        category: "classic",
+        cat: "classic", category: "classic",
         poet: "সুনীল গঙ্গোপাধ্যায়",
         keywords: ["সুনীল", "গঙ্গোপাধ্যায়", "sunil", "gangopadhyay", "কেউ কথা রাখেনি"],
         tracks: [
@@ -1145,7 +1190,7 @@
       {
         id: "PLbYfJuGAvXj0",
         title: "পূর্ণেন্দু পত্রীর কবিতা",
-        category: "classic",
+        cat: "classic", category: "classic",
         poet: "পূর্ণেন্দু পত্রী",
         keywords: ["পূর্ণেন্দু পত্রী", "purnendu patri", "কথোপকথন"],
         tracks: [
@@ -1155,7 +1200,7 @@
       {
         id: "PLH1bfQNjxoO4",
         title: "কহলিল জিবরানের কবিতা",
-        category: "classic",
+        cat: "classic", category: "classic",
         poet: "কহলিল জিবরান",
         keywords: ["কহলিল জিবরান", "kahlil gibran", "জিবরান"],
         tracks: [
@@ -1165,7 +1210,7 @@
       {
         id: "PLWdbfpvZ0JA8",
         title: "নীরেন্দ্রনাথ চক্রবর্তীর কবিতা",
-        category: "classic",
+        cat: "classic", category: "classic",
         poet: "নীরেন্দ্রনাথ চক্রবর্তী",
         keywords: ["নীরেন্দ্রনাথ চক্রবর্তী", "nirendranath chakraborty", "অমলকান্তি"],
         tracks: [
@@ -1175,7 +1220,7 @@
       {
         id: "PLPTwDh8BIGWA",
         title: "শক্তি চট্টোপাধ্যায়ের কবিতা",
-        category: "classic",
+        cat: "classic", category: "classic",
         poet: "শক্তি চট্টোপাধ্যায়",
         keywords: ["শক্তি চট্টোপাধ্যায়", "shakti chattopadhyay"],
         tracks: [
@@ -1186,7 +1231,7 @@
       {
         id: "PLuGlwPvvJfZ7YF02zBrkwRN9TQjWImCEI",
         title: "হুমায়ুন আজাদের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "হুমায়ুন আজাদ",
         keywords: ["হুমায়ুন আজাদ", "humayun azad", "আজাদ"],
         tracks: [
@@ -1200,7 +1245,7 @@
       {
         id: "PLFFs9voJXjGg",
         title: "নির্মলেন্দু গুণের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "নির্মলেন্দু গুণ",
         keywords: ["নির্মলেন্দু গুণ", "nirmalendu gun", "তুমি চলে যাচ্ছো"],
         tracks: [
@@ -1215,7 +1260,7 @@
       {
         id: "PLRqudbL0AKaI",
         title: "স্বপ্নীল চক্রবর্তীর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "স্বপ্নীল চক্রবর্তী",
         keywords: ["স্বপ্নীল চক্রবর্তী", "swapnil chakraborty", "প্যারাসিটামল", "ব্রেকআপ"],
         tracks: [
@@ -1231,7 +1276,7 @@
       {
         id: "PLNz4xN_v_7L0",
         title: "সালফিউরিক শুভর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "সালফিউরিক শুভ",
         keywords: ["সালফিউরিক শুভ", "sulfuric shuvo", "বৃষ্টি"],
         tracks: [
@@ -1243,7 +1288,7 @@
       {
         id: "PLI-aU8KR93Oo",
         title: "তসলিমা নাসরীনের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "তসলিমা নাসরীন",
         keywords: ["তসলিমা নাসরীন", "taslima nasrin", "প্রিয় রুদ্র"],
         tracks: [
@@ -1255,7 +1300,7 @@
       {
         id: "PLH8RXb48_Y74",
         title: "হেলাল হাফিজের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "হেলাল হাফিজ",
         keywords: ["হেলাল হাফিজ", "helal hafiz", "যাতায়াত", "পত্র দিও"],
         tracks: [
@@ -1266,7 +1311,7 @@
       {
         id: "PLC4GroVE3D_A",
         title: "শামসুর রহমানের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "শামসুর রহমান",
         keywords: ["শামসুর রহমান", "shamsur rahman"],
         tracks: [
@@ -1277,7 +1322,7 @@
       {
         id: "PLBM9S_ETqChk",
         title: "উদয়ন রাজীবের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "উদয়ন রাজীব",
         keywords: ["উদয়ন রাজীব", "udayan rajib"],
         tracks: [
@@ -1288,7 +1333,7 @@
       {
         id: "PLJcfNv0BeeEk",
         title: "ওয়ালিদ প্রত্যয় এর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "ওয়ালিদ প্রত্যয়",
         keywords: ["ওয়ালিদ প্রত্যয়", "walid prattoy", "কাজোরি"],
         tracks: [
@@ -1299,7 +1344,7 @@
       {
         id: "PLPtWEksWxRoo",
         title: "ভাস্কর চক্রবর্তীর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "ভাস্কর চক্রবর্তী",
         keywords: ["ভাস্কর চক্রবর্তী", "bhaskar chakraborty", "প্রার্থনা", "সুপর্ণা"],
         tracks: [
@@ -1310,7 +1355,7 @@
       {
         id: "PLd-M1jRnIkhA",
         title: "ইমতিয়াজ মাহমুদের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "ইমতিয়াজ মাহমুদ",
         keywords: ["ইমতিয়াজ মাহমুদ", "imtiaz mahmud"],
         tracks: [
@@ -1321,7 +1366,7 @@
       {
         id: "PLNBBaUuNMuPE",
         title: "সোয়েব মাহমুদের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "সোয়েব মাহমুদ",
         keywords: ["সোয়েব মাহমুদ", "shoeb mahmud"],
         tracks: [
@@ -1332,7 +1377,7 @@
       {
         id: "PLXczyxvSoj9Y",
         title: "তানিম মাহাবুবের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "তানিম মাহাবুব",
         keywords: ["তানিম মাহাবুব", "tanim mahabub"],
         tracks: [
@@ -1343,7 +1388,7 @@
       {
         id: "PLV4yhrSp9Aqw",
         title: "জয় গোস্বামীর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "জয় গোস্বামী",
         keywords: ["জয় গোস্বামী", "joy goswami", "সুপ্রভাত"],
         tracks: [
@@ -1353,7 +1398,7 @@
       {
         id: "PLZrGFQQAWyFA",
         title: "সুবোধ সরকারের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "সুবোধ সরকার",
         keywords: ["সুবোধ সরকার", "subodh sarkar", "রূপমকে একটা চাকরি দিন"],
         tracks: [
@@ -1363,7 +1408,7 @@
       {
         id: "PLNvIyrcHjlkA",
         title: "পার্থ প্রতিম চৌধুরীর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "পার্থ প্রতিম চৌধুরী",
         keywords: ["পার্থ প্রতিম চৌধুরী", "partha pratim chowdhury"],
         tracks: [
@@ -1373,7 +1418,7 @@
       {
         id: "PLMVdps_556RE",
         title: "মহাদেব সাহার কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "মহাদেব সাহা",
         keywords: ["মহাদেব সাহা", "mahadev saha"],
         tracks: [
@@ -1383,7 +1428,7 @@
       {
         id: "PLZBB4ClrIRu4",
         title: "শিলাজিৎ এর লিখা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "শিলাজিৎ",
         keywords: ["শিলাজিৎ", "shilajit"],
         tracks: [
@@ -1393,7 +1438,7 @@
       {
         id: "PLQgkstEVNqHU",
         title: "গোধুলি শর্মার কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "গোধুলি শর্মা",
         keywords: ["গোধুলি শর্মা", "godhuli sharma"],
         tracks: [
@@ -1403,7 +1448,7 @@
       {
         id: "PLdpojfxsqH_8",
         title: "দর্পন কবিরের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "দর্পন কবির",
         keywords: ["দর্পন কবির", "darpan kabir"],
         tracks: [
@@ -1413,7 +1458,7 @@
       {
         id: "PLFouUm0xyW-c",
         title: "সলিল চৌধুরীর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "সলিল চৌধুরী",
         keywords: ["সলিল চৌধুরী", "salil chowdhury"],
         tracks: [
@@ -1423,7 +1468,7 @@
       {
         id: "PLASQxnOLVMro",
         title: "প্রহরীর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "শামসুল হুদা (প্রহরী)",
         keywords: ["প্রহরী", "prohori", "শামসুল হুদা"],
         tracks: [
@@ -1433,7 +1478,7 @@
       {
         id: "PLbdi-TgSUoQY",
         title: "শরৎ কুমার মুখোপাধ্যায়ের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "শরৎ কুমার মুখোপাধ্যায়",
         keywords: ["শরৎ কুমার মুখোপাধ্যায়", "sharat kumar mukhopadhyay"],
         tracks: [
@@ -1443,7 +1488,7 @@
       {
         id: "PLKY_Fxj4Y3rY",
         title: "রামিসা মালিয়াতের লিখা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "রামিসা মালিয়াত",
         keywords: ["রামিসা মালিয়াত", "ramisa maliat"],
         tracks: [
@@ -1453,7 +1498,7 @@
       {
         id: "PLBDjUcvUNPaU",
         title: "পৃথ্বীরাজ চৌধুরীর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "পৃথ্বীরাজ চৌধুরী",
         keywords: ["পৃথ্বীরাজ চৌধুরী", "prithviraj chowdhury"],
         tracks: [
@@ -1463,7 +1508,7 @@
       {
         id: "PLI2w9fzS4apE",
         title: "শিমুল মোস্তাফার কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "শিমুল মোস্তাফা",
         keywords: ["শিমুল মোস্তাফা", "shimul moustafa"],
         tracks: [
@@ -1473,7 +1518,7 @@
       {
         id: "PLWsyy5e1O67A",
         title: "ভাস্কর চৌধুরীর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "ভাস্কর চৌধুরী",
         keywords: ["ভাস্কর চৌধুরী", "bhaskar chowdhury"],
         tracks: [
@@ -1483,7 +1528,7 @@
       {
         id: "PLNixkHVxaPVU",
         title: "আসাদুজ্জামানের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "আসাদুজ্জামান",
         keywords: ["আসাদুজ্জামান", "asaduzzaman"],
         tracks: [
@@ -1493,7 +1538,7 @@
       {
         id: "PLeQPuKV1nxY8",
         title: "হাসান রুবায়েতের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "হাসান রুবায়েত",
         keywords: ["হাসান রুবায়েত", "hasan rubayet"],
         tracks: [
@@ -1503,7 +1548,7 @@
       {
         id: "PLTbLPZEyA74o",
         title: "কামরুল ইসলামের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "কামরুল ইসলাম",
         keywords: ["কামরুল ইসলাম", "kamrul islam"],
         tracks: [
@@ -1513,7 +1558,7 @@
       {
         id: "PLfpaa0TIqP8I",
         title: "আল নাবিলের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "আল নাবিল",
         keywords: ["আল নাবিল", "al nabil"],
         tracks: [
@@ -1523,7 +1568,7 @@
       {
         id: "PLQA3CV7rFJZU",
         title: "ইমরুল কায়েসের লিখা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "ইমরুল কায়েস",
         keywords: ["ইমরুল কায়েস", "imrul kayes"],
         tracks: [
@@ -1533,7 +1578,7 @@
       {
         id: "PLI08G2ivVt7A",
         title: "রনজিৎ দাশের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "রনজিৎ দাশ",
         keywords: ["রনজিৎ দাশ", "ranjit dash"],
         tracks: [
@@ -1543,7 +1588,7 @@
       {
         id: "PLDC_p2C_S2uc",
         title: "নিবারণ চক্রবর্তীর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "নিবারণ চক্রবর্তী",
         keywords: ["নিবারণ চক্রবর্তী", "nibaron chakraborty"],
         tracks: [
@@ -1553,7 +1598,7 @@
       {
         id: "PLdXmWXC68UPw",
         title: "সুনীল সাইফুল্লাহর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "সুনীল সাইফুল্লাহ",
         keywords: ["সুনীল সাইফুল্লাহ", "sunil saifullah", "সকাল হলে একটি বাড়ি"],
         tracks: [
@@ -1563,7 +1608,7 @@
       {
         id: "PLM0t499tLgwk",
         title: "রজতশুভ মজুমদারের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "রজতশুভ্র মজুমদার",
         keywords: ["রজতশুভ্র মজুমদার", "rajatshubhra majumdar"],
         tracks: [
@@ -1573,7 +1618,7 @@
       {
         id: "PLTysTYKvLkLY",
         title: "তানি তামান্নার কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "তানি তামান্না",
         keywords: ["তানি তামান্না", "tani tamanna"],
         tracks: [
@@ -1583,7 +1628,7 @@
       {
         id: "PLfNcRvXLoJgU",
         title: "নচিকেতা চক্রবর্তীর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "নচিকেতা চক্রবর্তী",
         keywords: ["নচিকেতা চক্রবর্তী", "nachiketa chakraborty"],
         tracks: [
@@ -1593,7 +1638,7 @@
       {
         id: "PLYUxufhtIuqE",
         title: "আবুল হাসানের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "আবুল হাসান",
         keywords: ["আবুল হাসান", "abul hasan"],
         tracks: [
@@ -1603,7 +1648,7 @@
       {
         id: "PLQlbka9rM7rc",
         title: "রুদ্র মুহাম্মদ শহিদুল্লাহর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "রুদ্র মুহাম্মদ শহিদুল্লাহ",
         keywords: ["রুদ্র মুহাম্মদ শহিদুল্লাহ", "rudra muhammad shahidullah"],
         tracks: [
@@ -1613,7 +1658,7 @@
       {
         id: "PLSA0UgfN-Fsc",
         title: "সৈয়দ আমীনের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "সৈয়দ আমীন",
         keywords: ["সৈয়দ আমীন", "syed amin"],
         tracks: [
@@ -1623,7 +1668,7 @@
       {
         id: "PLR8H4rnUwZeU",
         title: "তারাপদ রায়ের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "তারাপদ রায়",
         keywords: ["তারাপদ রায়", "tarapada ray"],
         tracks: [
@@ -1633,7 +1678,7 @@
       {
         id: "PLfLcIKPOKV1U",
         title: "রুদ্র গোস্বামীর কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "রুদ্র গোস্বামী",
         keywords: ["রুদ্র গোস্বামী", "rudra goswami"],
         tracks: [
@@ -1643,7 +1688,7 @@
       {
         id: "PLF5DoL7d6qOQ",
         title: "শ্যামল কান্তি দাশের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "শ্যামল কান্তি দাশ",
         keywords: ["শ্যামল কান্তি দাশ", "shyamal kanti dash"],
         tracks: [
@@ -1653,7 +1698,7 @@
       {
         id: "PLZobY2wsMypE",
         title: "গোলাম মোহাম্মদের কবিতা",
-        category: "contemporary",
+        cat: "contemporary", category: "contemporary",
         poet: "গোলাম মোহাম্মদ",
         keywords: ["গোলাম মোহাম্মদ", "golam mohammad"],
         tracks: [
@@ -1664,88 +1709,180 @@
     ];
 
     let currentCategory = 'all';
+    let currentSort = 'most-files';
     let currentModalPlaylistId = null;
 
-    // Render Playlists Grid
-    function renderPlaylists(list) {
-      const container = document.getElementById('playlists-grid-box');
+    function sortPlaylists(list, sortType = currentSort) {
+      const arr = [...list];
+      if (sortType === 'most-files') {
+        return arr.sort((a, b) => (b.tracks.length - a.tracks.length) || a.title.localeCompare(b.title, 'bn'));
+      } else if (sortType === 'most-played') {
+        const getPopularity = (pl) => {
+          let score = pl.tracks.length * 6;
+          const kw = (pl.keywords || []).join(' ').toLowerCase();
+          if (pl.id === 'humayun-ahmed-audio-stories') score += 120;
+          if (pl.id.includes('PLXXyLjnn882s') || kw.includes('বনলতা সেন') || kw.includes('জীবনানন্দ')) score += 110;
+          if (pl.id.includes('PLeBxyQ_p-4cM') || kw.includes('সুনীল গঙ্গোপাধ্যায়')) score += 105;
+          if (pl.id.includes('PLuGlwPvvJfZ6zkjnZKHIZWpyMLFQsuzye') || kw.includes('পেন্ডুলাম')) score += 100;
+          if (pl.id.includes('PLG_jKsB9y-n4') || kw.includes('রবীন্দ্রনাথ')) score += 95;
+          return score;
+        };
+        return arr.sort((a, b) => getPopularity(b) - getPopularity(a));
+      } else if (sortType === 'last-updated') {
+        const getRecency = (pl) => {
+          let score = 0;
+          const allText = (pl.title + ' ' + (pl.keywords || []).join(' ') + ' ' + pl.tracks.map(t => t.title).join(' ')).toLowerCase();
+          if (allText.includes('2026')) score += 120;
+          if (allText.includes('2025')) score += 90;
+          if (allText.includes('2024')) score += 70;
+          return score + pl.tracks.length * 2;
+        };
+        return arr.sort((a, b) => getRecency(b) - getRecency(a));
+      } else if (sortType === 'name') {
+        return arr.sort((a, b) => a.title.localeCompare(b.title, 'bn'));
+      }
+      return arr;
+    }
+
+    function changeSort(sortType, btn) {
+      currentSort = sortType;
+      document.querySelectorAll('.sort-pill').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      applyFilters();
+    }
+
+    const shelvesConfig = [
+      { id: 'shelf-films', cat: 'films', title: 'শর্ট ফিল্ম ও সিনেমাটোগ্রাফি', subtitle: 'পেন্ডুলাম, অরিগামি সহ সকল মৌলিক চলচ্চিত্র নির্মাণ', icon: '🎬', filter: p => p.category === 'films' },
+      { id: 'shelf-special', cat: 'special', title: 'উপন্যাস, অডিও গল্প ও মেডিকেল স্মৃতিগাথা', subtitle: 'হুমায়ূন আহমেদের গল্প, কাঞ্চন ফুলের কবি, SOMC Tales ও বিশেষ আড্ডা', icon: '✨', filter: p => p.category === 'special' },
+      { id: 'shelf-classic', cat: 'classic', title: 'ধ্রুপদী সাহিত্য ও রবীন্দ্র-জীবনানন্দ সংকলন', subtitle: 'জীবনানন্দ দাশ, রবীন্দ্রনাথ ঠাকুর ও সুনীল গঙ্গোপাধ্যায়ের সৃষ্টি', icon: '📖', filter: p => p.category === 'classic' },
+      { id: 'shelf-contemp-multi', cat: 'contemporary', title: 'কবিদের বিশেষ সংকলন (একাধিক পর্ব)', subtitle: 'নির্মলেন্দু গুণ, স্বপ্নীল চক্রবর্তী, হুমায়ুন আজাদ সহ পূর্ণাঙ্গ সিরিজ', icon: '🎙️', filter: p => p.category === 'contemporary' && p.tracks.length > 1 },
+      { id: 'shelf-contemp-single', cat: 'contemporary', title: 'আধুনিক ও প্রিয় কবিদের একক কবিতা সম্ভার', subtitle: 'জয় গোস্বামী, সুবোধ সরকার, মহাদেব সাহা সহ আধুনিক কণ্ঠস্বর', icon: '🪶', filter: p => p.category === 'contemporary' && p.tracks.length === 1 }
+    ];
+
+    function buildEmbedCardHTML(pl, isScrollCard = true) {
+      const trackPreview = pl.tracks[0]?.title || 'অডিও ও ভিডিও সংকলন';
+      const firstId = pl.tracks[0]?.videoId || 'gzaVGND5H9E';
+      const cardClass = isScrollCard ? 'pl-card scroll-card' : 'pl-card';
+      return `
+        <div class="${cardClass}" onclick="openModal('${pl.id}')">
+          <div class="pl-thumb-wrap">
+            <img src="https://i.ytimg.com/vi/${firstId}/hqdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${firstId}/mqdefault.jpg';" alt="${pl.title}" loading="lazy">
+            <div class="pl-thumb-scrim"></div>
+            <span class="pl-count-pill">${pl.tracks.length}টি ভিডিও</span>
+            <span class="pl-poet-overlay">${pl.poet}</span>
+            <span class="pl-play-dot">▶</span>
+          </div>
+          <div class="pl-body">
+            <div>
+              <div class="pl-title">${pl.title}</div>
+              <div class="pl-preview-track">${trackPreview}</div>
+            </div>
+            <div class="pl-action-bar">
+              <span>শুনুন ও দেখুন</span>
+              <span>→</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function scrollShelf(trackId, direction) {
+      const el = document.getElementById(trackId);
+      if (el) el.scrollBy({ left: direction * Math.min(el.clientWidth * 0.78, 560), behavior: 'smooth' });
+    }
+
+    function renderPlaylists(list, isSearch = false) {
+      const container = document.getElementById('playlists-container');
       container.innerHTML = '';
 
-      if (list.length === 0) {
-        const query = document.getElementById('pl-search-input').value.trim().toLowerCase();
-        let noticeText = "কোনো প্লেলিস্ট পাওয়া যায়নি।";
-        if (query.includes('নজরুল') || query.includes('nazrul')) {
-          noticeText = "💡 ডা. সুমনের চ্যানেলে এখনো কাজী নজরুল ইসলামের কোনো কবিতা বা প্লেলিস্ট আপলোড করা হয়নি। তবে হুমায়ূন আহমেদ, রবীন্দ্রনাথ, জীবনানন্দ, সুনীল গঙ্গোপাধ্যায় সহ অন্যান্য সংকলন শুনতে পারেন।";
+      if (isSearch) {
+        if (list.length === 0) {
+          const query = document.getElementById('pl-search-input').value.trim().toLowerCase();
+          let notice = `"${query}" সম্পর্কিত কোনো প্লেলিস্ট পাওয়া যায়নি।`;
+          if (query.includes('নজরুল') || query.includes('nazrul')) {
+            notice = "ডা. সুমনের চ্যানেলে এখনো কাজী নজরুল ইসলামের কোনো একক কবিতা বা প্লেলিস্ট আপলোড করা হয়নি। তবে হুমায়ূন আহমেদ, রবীন্দ্রনাথ, জীবনানন্দ, সুনীল গঙ্গোপাধ্যায় সহ অন্যান্য সংকলন শুনতে পারেন।";
+          }
+          container.innerHTML = `
+            <div style="padding:24px;border-radius:16px;background:var(--paper-warm);border:1px solid rgba(14,41,29,0.14);text-align:center;">
+              <p style="font-weight:700;color:var(--kochupata-900);margin-bottom:10px;">${notice}</p>
+              <button onclick="clearSearch()" class="btn-surprise">সকল প্লেলিস্টে ফিরে যান</button>
+            </div>`;
+          return;
         }
+        const sortedList = sortPlaylists(list, currentSort);
         container.innerHTML = `
-          <div class="info-banner">
-            ${noticeText}
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <span style="font-size:13px;font-weight:700;color:var(--kochupata-900);">অনুসন্ধানের ফলাফল (${sortedList.length}টি প্লেলিস্ট)</span>
+            <button onclick="clearSearch()" style="background:none;border:none;color:var(--brick-600);font-weight:700;font-size:12px;cursor:pointer;">✕ অনুসন্ধান বাতিল</button>
           </div>
-        `;
+          <div class="playlists-grid">${sortedList.map(pl => buildEmbedCardHTML(pl, false)).join('')}</div>`;
         return;
       }
 
-      list.forEach(pl => {
-        const card = document.createElement('div');
-        card.className = 'pl-card';
-        card.onclick = () => openModal(pl.id);
-
-        const trackPreview = pl.tracks[0]?.title || 'অডিও ও ভিডিও সংকলন';
-        const trackCount = pl.tracks.length;
-
-        card.innerHTML = `
-          <div>
-            <div class="pl-top-row">
-              <span class="pl-tag">${pl.poet}</span>
-              <span class="pl-count">${trackCount}টি ভিডিও</span>
+      const activeShelves = currentCategory === 'all' ? shelvesConfig : shelvesConfig.filter(s => s.cat === currentCategory);
+      activeShelves.forEach(shelf => {
+        const matched = list.filter(shelf.filter);
+        if (matched.length === 0) return;
+        const shelfItems = sortPlaylists(matched, currentSort);
+        const trackId = `track-${shelf.id}`;
+        container.insertAdjacentHTML('beforeend', `
+          <div class="category-row">
+            <div class="category-row-header">
+              <div class="category-row-title-box">
+                <div class="cat-icon-badge">${shelf.icon}</div>
+                <div>
+                  <div class="cat-title-text">
+                    <span>${shelf.title}</span>
+                    <span class="cat-count-badge">${shelfItems.length}টি প্লেলিস্ট</span>
+                  </div>
+                  <div class="cat-sub-text">${shelf.subtitle}</div>
+                </div>
+              </div>
+              <div class="scroll-nav-btns">
+                <button onclick="scrollShelf('${trackId}', -1)" class="nav-arrow-btn">‹</button>
+                <button onclick="scrollShelf('${trackId}', 1)" class="nav-arrow-btn">›</button>
+              </div>
             </div>
-            <div class="pl-title">${pl.title}</div>
-            <div class="pl-preview-track">${trackPreview}</div>
+            <div class="scroll-track" id="${trackId}">
+              ${shelfItems.map(pl => buildEmbedCardHTML(pl, true)).join('')}
+            </div>
           </div>
-          <div class="pl-action-bar">
-            <span>ভিডিও তালিকা দেখুন</span>
-            <span>▶</span>
-          </div>
-        `;
-        container.appendChild(card);
+        `);
       });
     }
 
-    // Filter by Category
+    function quickPoetFilter(term) {
+      document.getElementById('pl-search-input').value = term;
+      applyFilters();
+    }
+    function clearSearch() {
+      document.getElementById('pl-search-input').value = '';
+      applyFilters();
+    }
     function filterBy(cat, btn) {
       currentCategory = cat;
       document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
       if (btn) btn.classList.add('active');
       applyFilters();
     }
-
-    // Live Search
-    function handleSearch() {
-      applyFilters();
-    }
+    function handleSearch() { applyFilters(); }
 
     function applyFilters() {
       const q = document.getElementById('pl-search-input').value.toLowerCase().trim();
-      let results = allPlaylists;
-
-      if (currentCategory !== 'all') {
-        results = results.filter(p => p.category === currentCategory);
-      }
-
       if (q) {
-        results = results.filter(p => {
-          const matchTitle = p.title.toLowerCase().includes(q);
-          const matchPoet = p.poet.toLowerCase().includes(q);
-          const matchKw = p.keywords.some(k => k.toLowerCase().includes(q));
-          const matchTrack = p.tracks.some(t => t.title.toLowerCase().includes(q));
-          return matchTitle || matchPoet || matchKw || matchTrack;
-        });
+        const results = allPlaylists.filter(p =>
+          p.title.toLowerCase().includes(q) ||
+          p.poet.toLowerCase().includes(q) ||
+          p.keywords.some(k => k.toLowerCase().includes(q)) ||
+          p.tracks.some(t => t.title.toLowerCase().includes(q))
+        );
+        renderPlaylists(results, true);
+      } else {
+        const results = currentCategory === 'all' ? allPlaylists : allPlaylists.filter(p => p.category === currentCategory);
+        renderPlaylists(results, false);
       }
-
-      renderPlaylists(results);
     }
 
-    // Top Featured Video Switcher
     function switchFeaturedVideo(videoId, title, btn) {
       document.getElementById('featured-iframe').src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
       document.getElementById('featured-now-label').innerText = title;
@@ -1753,89 +1890,67 @@
       if (btn) btn.classList.add('active');
     }
 
-    // Open Modal
-    function openModal(playlistId) {
+    function openRandomRecitation() {
+      const pl = allPlaylists[Math.floor(Math.random() * allPlaylists.length)];
+      const tr = pl.tracks[Math.floor(Math.random() * pl.tracks.length)];
+      openModal(pl.id, tr.videoId);
+    }
+
+    function openModal(playlistId, startVideoId = null) {
       const pl = allPlaylists.find(p => p.id === playlistId);
       if (!pl) return;
-
       currentModalPlaylistId = playlistId;
-
       document.getElementById('modal-title').innerText = pl.title;
       document.getElementById('modal-count-info').innerText = `${pl.tracks.length}টি ভিডিও/অডিও রয়েছে`;
-      
-      const extLink = document.getElementById('modal-yt-full-link');
-      if (pl.id.startsWith('PL')) {
-        extLink.href = `https://www.youtube.com/playlist?list=${pl.id}`;
-      } else {
-        extLink.href = `https://www.youtube.com/@drsumon200/videos`;
-      }
+      document.getElementById('modal-yt-full-link').href = pl.id.startsWith('PL')
+        ? `https://www.youtube.com/playlist?list=${pl.id}`
+        : `https://www.youtube.com/@drsumon200/videos`;
 
-      // Populate Tracklist
       const listContainer = document.getElementById('modal-tracklist-items');
       listContainer.innerHTML = '';
-
       pl.tracks.forEach((track, idx) => {
         const item = document.createElement('div');
         item.id = `modal-track-row-${track.videoId}`;
         item.className = `track-row ${idx === 0 ? 'active' : ''}`;
         item.onclick = () => playTrack(track.videoId, track.title);
-
         item.innerHTML = `
-          <div class="track-num">${idx + 1}</div>
-          <div class="track-name" title="${track.title}">${track.title}</div>
-          <div class="track-icon">▶</div>
+          <img src="https://i.ytimg.com/vi/${track.videoId}/mqdefault.jpg" alt="${track.title}" class="track-thumb">
+          <div class="track-name" title="${track.title}">${idx + 1}. ${track.title}</div>
+          <span style="color:var(--marigold-400);font-size:11px;">▶</span>
         `;
         listContainer.appendChild(item);
       });
 
-      // Play the first video directly
-      if (pl.tracks.length > 0) {
-        playTrack(pl.tracks[0].videoId, pl.tracks[0].title);
-      }
+      const target = startVideoId
+        ? (pl.tracks.find(t => t.videoId === startVideoId) || pl.tracks[0])
+        : pl.tracks[0];
+      if (target) playTrack(target.videoId, target.title);
 
-      // Show Modal
       document.getElementById('playlist-modal-overlay').classList.add('active');
     }
 
     function playTrack(videoId, title) {
       document.getElementById('modal-iframe').src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
       document.getElementById('modal-active-track-title').innerText = title;
-
-      // Highlight active track
       const pl = allPlaylists.find(p => p.id === currentModalPlaylistId);
       if (pl) {
         pl.tracks.forEach(t => {
           const row = document.getElementById(`modal-track-row-${t.videoId}`);
-          if (row) {
-            if (t.videoId === videoId) {
-              row.classList.add('active');
-            } else {
-              row.classList.remove('active');
-            }
-          }
+          if (row) row.classList.toggle('active', t.videoId === videoId);
         });
       }
     }
 
     function closeModal() {
-      const overlay = document.getElementById('playlist-modal-overlay');
-      overlay.classList.remove('active');
+      document.getElementById('playlist-modal-overlay').classList.remove('active');
       document.getElementById('modal-iframe').src = '';
     }
 
-    // Close on overlay backdrop click
     document.getElementById('playlist-modal-overlay').addEventListener('click', (e) => {
-      if (e.target.id === 'playlist-modal-overlay') {
-        closeModal();
-      }
+      if (e.target.id === 'playlist-modal-overlay') closeModal();
     });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
 
-    // Close on Escape key
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeModal();
-    });
-
-    // Initial Load
     renderPlaylists(allPlaylists);
   </script>
 </body>
