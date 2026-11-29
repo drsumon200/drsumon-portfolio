@@ -631,6 +631,13 @@
                     </button>
                     <input id="hero-vol" type="range" min="0" max="100" value="85" oninput="heroPlayerCtrl.setVolume(this.value)" aria-label="ভলিউম" class="cinema-range w-14">
                   </div>
+                  <select id="hero-quality-select" onchange="heroPlayerCtrl.setQuality(this.value)" title="ভিডিও কোয়ালিটি" aria-label="ভিডিও কোয়ালিটি" class="px-2 py-1 rounded-lg bg-kochupata-800 hover:bg-kochupata-700 border border-marigold-400/30 text-marigold-300 text-[11px] font-bold focus:outline-none cursor-pointer">
+                    <option value="default">Auto</option>
+                    <option value="hd1080">1080p</option>
+                    <option value="hd720">720p</option>
+                    <option value="large">480p</option>
+                    <option value="medium">360p</option>
+                  </select>
                   <button id="hero-speed-btn" onclick="heroPlayerCtrl.cycleSpeed()" title="গতি পরিবর্তন" class="px-2 py-1 rounded-lg bg-kochupata-800 hover:bg-brick-600 border border-marigold-400/30 text-marigold-300 text-[11px] font-bold transition-colors cursor-pointer">1x</button>
                   <button onclick="heroPlayerCtrl.fullscreen()" title="ফুলস্ক্রিন" class="w-7 h-7 rounded-lg bg-paper/10 hover:bg-kochupata-700 text-paper flex items-center justify-center transition-colors cursor-pointer">
                     <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
@@ -1023,6 +1030,13 @@
                     </button>
                     <input id="modal-vol" type="range" min="0" max="100" value="85" oninput="modalPlayerCtrl.setVolume(this.value)" aria-label="ভলিউম" class="cinema-range w-14">
                   </div>
+                  <select id="modal-quality-select" onchange="modalPlayerCtrl.setQuality(this.value)" title="ভিডিও কোয়ালিটি" aria-label="ভিডিও কোয়ালিটি" class="px-2 py-1 rounded-lg bg-kochupata-800 hover:bg-kochupata-700 border border-marigold-400/30 text-marigold-300 text-[11px] font-bold focus:outline-none cursor-pointer">
+                    <option value="default">Auto</option>
+                    <option value="hd1080">1080p</option>
+                    <option value="hd720">720p</option>
+                    <option value="large">480p</option>
+                    <option value="medium">360p</option>
+                  </select>
                   <button id="modal-speed-btn" onclick="modalPlayerCtrl.cycleSpeed()" title="গতি পরিবর্তন" class="px-2 py-1 rounded-lg bg-kochupata-800 hover:bg-brick-600 border border-marigold-400/30 text-marigold-300 text-[11px] font-bold transition-colors cursor-pointer">1x</button>
                   <button onclick="modalPlayerCtrl.fullscreen()" title="ফুলস্ক্রিন" class="w-7 h-7 rounded-lg bg-paper/10 hover:bg-kochupata-700 text-paper flex items-center justify-center transition-colors cursor-pointer">
                     <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
@@ -2628,6 +2642,18 @@
     // Custom Kochupata & Marigold YouTube Cinema Player Controller (Autoplay OFF)
     // =========================================================================
     const SPEED_STEPS = [1, 1.25, 1.5, 0.75];
+    const QUALITY_LABELS = {
+      default: 'Auto',
+      highres: '4K+',
+      hd2160: '4K',
+      hd1440: '1440p',
+      hd1080: '1080p',
+      hd720: '720p',
+      large: '480p',
+      medium: '360p',
+      small: '240p',
+      tiny: '144p'
+    };
 
     function formatPlayerTime(sec) {
       if (!sec || isNaN(sec)) return '0:00';
@@ -2638,7 +2664,7 @@
     }
 
     class CinemaPlayer {
-      constructor({ mountId, curtainId, curtainImgId, playBtnId, seekId, timeId, muteBtnId, volId, speedBtnId, shellId, initialVideoId }) {
+      constructor({ mountId, curtainId, curtainImgId, playBtnId, seekId, timeId, muteBtnId, volId, speedBtnId, qualitySelectId, shellId, initialVideoId }) {
         this.mountId = mountId;
         this.curtainId = curtainId;
         this.curtainImgId = curtainImgId;
@@ -2648,6 +2674,7 @@
         this.muteBtnId = muteBtnId;
         this.volId = volId;
         this.speedBtnId = speedBtnId;
+        this.qualitySelectId = qualitySelectId;
         this.shellId = shellId;
         this.currentVideoId = initialVideoId;
         this.player = null;
@@ -2655,6 +2682,7 @@
         this.isSeeking = false;
         this.isPlaying = false;
         this.speedIdx = 0;
+        this.preferredQuality = 'default';
         this.pollTimer = null;
         this.fallbackRendered = false;
       }
@@ -2689,6 +2717,10 @@
                 this.hideCurtain();
                 this.updatePlayIcon(true);
                 this.startPolling();
+                this.syncAvailableQualities();
+                if (this.preferredQuality !== 'default' && typeof this.player.setPlaybackQuality === 'function') {
+                  this.player.setPlaybackQuality(this.preferredQuality);
+                }
               } else if (e.data === YT.PlayerState.PAUSED) {
                 this.isPlaying = false;
                 this.updatePlayIcon(false);
@@ -2699,6 +2731,9 @@
                 this.stopPolling();
                 this.showCurtain();
               }
+            },
+            onPlaybackQualityChange: () => {
+              this.syncAvailableQualities();
             }
           }
         });
@@ -2827,6 +2862,28 @@
         }
       }
 
+      setQuality(level) {
+        this.preferredQuality = level || 'default';
+        if (this.ready && this.player && typeof this.player.setPlaybackQuality === 'function') {
+          this.player.setPlaybackQuality(this.preferredQuality);
+        }
+      }
+
+      syncAvailableQualities() {
+        const select = document.getElementById(this.qualitySelectId);
+        if (!select || !this.ready || !this.player || typeof this.player.getAvailableQualityLevels !== 'function') return;
+        const levels = this.player.getAvailableQualityLevels();
+        if (!Array.isArray(levels) || levels.length === 0) return;
+
+        const cleanLevels = ['default', ...levels.filter(l => l !== 'auto' && l !== 'unknown' && QUALITY_LABELS[l])];
+        select.innerHTML = cleanLevels.map(l => `<option value="${l}">${QUALITY_LABELS[l] || l}</option>`).join('');
+        if (cleanLevels.includes(this.preferredQuality)) {
+          select.value = this.preferredQuality;
+        } else {
+          select.value = 'default';
+        }
+      }
+
       fullscreen() {
         const shell = document.getElementById(this.shellId);
         if (!shell) return;
@@ -2925,6 +2982,7 @@
       muteBtnId: 'hero-mute-btn',
       volId: 'hero-vol',
       speedBtnId: 'hero-speed-btn',
+      qualitySelectId: 'hero-quality-select',
       shellId: 'hero-cinema-shell',
       initialVideoId: 'BT4jCrnSwCQ'
     });
@@ -2939,6 +2997,7 @@
       muteBtnId: 'modal-mute-btn',
       volId: 'modal-vol',
       speedBtnId: 'modal-speed-btn',
+      qualitySelectId: 'modal-quality-select',
       shellId: 'modal-cinema-shell',
       initialVideoId: ''
     });
